@@ -1,72 +1,23 @@
 [
   {
-    "orario": "17:35",
-    "giocatori": "Damian Bucko - Lukasz Buklat",
-    "quota1": "1.77",
-    "quota2": "1.90",
+    "orario": "23:05",
+    "giocatori": "Karol Guzy - Damian Bucko",
+    "quota1": "1.83",
+    "quota2": "1.83",
     "set": 1
   },
   {
-    "orario": "17:40",
-    "giocatori": "Tomas Fojtik - Dalibor Velky Jnr",
-    "quota1": "1.79",
-    "quota2": "1.92",
+    "orario": "23:10",
+    "giocatori": "Jiri Palat - Dalibor Velky Jnr",
+    "quota1": "1.96",
+    "quota2": "1.76",
     "set": 1
   },
   {
-    "orario": "18:10",
-    "giocatori": "Lukas Kantor - Lukas Dzida",
-    "quota1": "1.95",
-    "quota2": "1.77",
-    "set": 1
-  },
-  {
-    "orario": "18:15",
-    "giocatori": "Kamil Kleprlik - Frantisek Chaloupka",
-    "quota1": "1.97",
-    "quota2": "1.75",
-    "set": 1
-  },
-  {
-    "orario": "18:35",
-    "giocatori": "Piotr Odelski - Bartosz Bilski",
-    "quota1": "1.72",
-    "quota2": "2.01",
-    "set": 1
-  },
-  {
-    "orario": "19:40",
-    "giocatori": "Michal Raska - Ivan Heuman",
-    "quota1": "1.97",
-    "quota2": "1.74",
-    "set": 1
-  },
-  {
-    "orario": "20:10",
-    "giocatori": "Dalibor Velky Jnr - Jiri Palat",
-    "quota1": "1.90",
-    "quota2": "1.81",
-    "set": 1
-  },
-  {
-    "orario": "20:15",
-    "giocatori": "Daniel Vitasek - Jan Krupnik",
-    "quota1": "1.86",
-    "quota2": "1.84",
-    "set": 1
-  },
-  {
-    "orario": "20:40",
-    "giocatori": "Michal Raska - Jiri Palat",
-    "quota1": "1.88",
-    "quota2": "1.80",
-    "set": 1
-  },
-  {
-    "orario": "21:10",
-    "giocatori": "Ivan Heuman - Dalibor Velky Jnr",
-    "quota1": "1.81",
-    "quota2": "1.89",
+    "orario": "00:05",
+    "giocatori": "Piotr Odelski - Lukasz Buklat",
+    "quota1": "1.75",
+    "quota2": "1.95",
     "set": 1
   }
 ]
