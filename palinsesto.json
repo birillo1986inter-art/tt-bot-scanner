@@ -1,23 +1,177 @@
 [
   {
-    "orario": "23:05",
-    "giocatori": "Karol Guzy - Damian Bucko",
-    "quota1": "1.83",
+    "orario": "08:05",
+    "giocatori": "Krzysztof Zapala - Pawel Kos",
+    "quota1": "1.79",
+    "quota2": "1.91",
+    "set": 1
+  },
+  {
+    "orario": "08:15",
+    "giocatori": "Anton Veliiev - Ales Cizek",
+    "quota1": "1.77",
+    "quota2": "1.94",
+    "set": 1
+  },
+  {
+    "orario": "08:35",
+    "giocatori": "Petr Pesout - Martin Chmelicek",
+    "quota1": "1.87",
     "quota2": "1.83",
     "set": 1
   },
   {
-    "orario": "23:10",
-    "giocatori": "Jiri Palat - Dalibor Velky Jnr",
-    "quota1": "1.96",
-    "quota2": "1.76",
+    "orario": "08:35",
+    "giocatori": "Krzysztof Zapala - Lukasz Buklat",
+    "quota1": "1.85",
+    "quota2": "1.85",
     "set": 1
   },
   {
-    "orario": "00:05",
+    "orario": "08:55",
+    "giocatori": "Jachym Sebl - Petr Vodal",
+    "quota1": "1.86",
+    "quota2": "1.82",
+    "set": 1
+  },
+  {
+    "orario": "09:05",
     "giocatori": "Piotr Odelski - Lukasz Buklat",
-    "quota1": "1.75",
-    "quota2": "1.95",
+    "quota1": "1.73",
+    "quota2": "1.99",
+    "set": 1
+  },
+  {
+    "orario": "09:25",
+    "giocatori": "Zdenek Muhlhauser - Ales Brandtl Jr",
+    "quota1": "1.83",
+    "quota2": "1.88",
+    "set": 1
+  },
+  {
+    "orario": "09:35",
+    "giocatori": "Simon Mezlik - Petr Pesout",
+    "quota1": "2.01",
+    "quota2": "1.73",
+    "set": 1
+  },
+  {
+    "orario": "10:05",
+    "giocatori": "Karol Guzy - Damian Bucko",
+    "quota1": "1.87",
+    "quota2": "1.83",
+    "set": 1
+  },
+  {
+    "orario": "10:10",
+    "giocatori": "Jonas Bartolomej - Tomas Stempak",
+    "quota1": "1.76",
+    "quota2": "1.94",
+    "set": 1
+  },
+  {
+    "orario": "10:25",
+    "giocatori": "Petr Vodal - Zdenek Muhlhauser",
+    "quota1": "1.99",
+    "quota2": "1.72",
+    "set": 1
+  },
+  {
+    "orario": "10:35",
+    "giocatori": "Martin Chmelicek - Simon Mezlik",
+    "quota1": "1.85",
+    "quota2": "1.86",
+    "set": 1
+  },
+  {
+    "orario": "10:50",
+    "giocatori": "Daniel Zelezny - Ondrej Knazik",
+    "quota1": "1.81",
+    "quota2": "1.88",
+    "set": 1
+  },
+  {
+    "orario": "12:10",
+    "giocatori": "Michal Macurak - Anton Veliiev",
+    "quota1": "1.79",
+    "quota2": "1.91",
+    "set": 1
+  },
+  {
+    "orario": "12:45",
+    "giocatori": "Michal Moravec - Kamil Kleprlik",
+    "quota1": "1.72",
+    "quota2": "2.00",
+    "set": 1
+  },
+  {
+    "orario": "13:05",
+    "giocatori": "Matej Holub - Tomas Trnka",
+    "quota1": "1.98",
+    "quota2": "1.74",
+    "set": 1
+  },
+  {
+    "orario": "13:15",
+    "giocatori": "Tomas Molin - Jan Pribyl",
+    "quota1": "1.94",
+    "quota2": "1.79",
+    "set": 1
+  },
+  {
+    "orario": "13:20",
+    "giocatori": "Lukas Dominik Rek - Simon Holik",
+    "quota1": "1.85",
+    "quota2": "1.84",
+    "set": 1
+  },
+  {
+    "orario": "13:25",
+    "giocatori": "Daniel Zelezny - Ondrej Knazik",
+    "quota1": "1.82",
+    "quota2": "1.89",
+    "set": 1
+  },
+  {
+    "orario": "13:35",
+    "giocatori": "Martin Jirasek - Radek Fnukal",
+    "quota1": "1.90",
+    "quota2": "1.80",
+    "set": 1
+  },
+  {
+    "orario": "13:45",
+    "giocatori": "Michal Moravec - Jan Pribyl",
+    "quota1": "1.74",
+    "quota2": "1.98",
+    "set": 1
+  },
+  {
+    "orario": "13:55",
+    "giocatori": "Petr Vodal - Ondrej Knazik",
+    "quota1": "1.95",
+    "quota2": "1.75",
+    "set": 1
+  },
+  {
+    "orario": "14:05",
+    "giocatori": "Matej Holub - Radek Fnukal",
+    "quota1": "1.79",
+    "quota2": "1.92",
+    "set": 1
+  },
+  {
+    "orario": "14:10",
+    "giocatori": "Anton Veliiev - Jan Krupnik",
+    "quota1": "1.85",
+    "quota2": "1.85",
+    "set": 1
+  },
+  {
+    "orario": "14:25",
+    "giocatori": "Zdenek Muhlhauser - Daniel Zelezny",
+    "quota1": "2.00",
+    "quota2": "1.71",
     "set": 1
   }
 ]
