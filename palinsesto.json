@@ -1,12 +1,5 @@
 [
   {
-    "orario": "16:50",
-    "giocatori": "Zbynek Vyskocil - Pavel Cibik",
-    "quota1": "1.73",
-    "quota2": "2.01",
-    "set": 1
-  },
-  {
     "orario": "17:40",
     "giocatori": "Jan Przybyla - Jakub Volny",
     "quota1": "1.71",
@@ -16,14 +9,14 @@
   {
     "orario": "18:05",
     "giocatori": "Martin Chmelicek - Simon Mezlik",
-    "quota1": "1.81",
-    "quota2": "1.88",
+    "quota1": "1.78",
+    "quota2": "1.93",
     "set": 1
   },
   {
     "orario": "18:15",
     "giocatori": "Tomas Molin - Erik Precek",
-    "quota1": "1.85",
+    "quota1": "1.88",
     "quota2": "1.84",
     "set": 1
   },
@@ -38,7 +31,14 @@
     "orario": "18:55",
     "giocatori": "Jan Kocab - Marek Kulisek",
     "quota1": "1.99",
-    "quota2": "1.73",
+    "quota2": "1.71",
+    "set": 1
+  },
+  {
+    "orario": "19:05",
+    "giocatori": "Sylwester Wloszek - Bartlomiej Molka",
+    "quota1": "1.99",
+    "quota2": "1.71",
     "set": 1
   },
   {
@@ -52,7 +52,7 @@
     "orario": "20:20",
     "giocatori": "Lukas Vich - Zbynek Vyskocil",
     "quota1": "1.79",
-    "quota2": "1.92",
+    "quota2": "1.90",
     "set": 1
   },
   {
@@ -65,7 +65,7 @@
   {
     "orario": "20:50",
     "giocatori": "Radek Zeman - Tomas Krejci",
-    "quota1": "1.95",
+    "quota1": "1.97",
     "quota2": "1.76",
     "set": 1
   },
@@ -79,15 +79,15 @@
   {
     "orario": "21:20",
     "giocatori": "Tomas Krejci - Lukas Vich",
-    "quota1": "1.95",
+    "quota1": "1.91",
     "quota2": "1.77",
     "set": 1
   },
   {
     "orario": "21:25",
     "giocatori": "Ondrej Fiklik - Martin Sulc",
-    "quota1": "1.96",
-    "quota2": "1.75",
+    "quota1": "1.91",
+    "quota2": "1.79",
     "set": 1
   },
   {
@@ -100,8 +100,8 @@
   {
     "orario": "21:40",
     "giocatori": "Jiri Vanous - Jakub Volny",
-    "quota1": "1.93",
-    "quota2": "1.77",
+    "quota1": "1.91",
+    "quota2": "1.79",
     "set": 1
   },
   {
