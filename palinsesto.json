@@ -1,163 +1,37 @@
 [
   {
-    "orario": "16:00",
-    "giocatori": "Josef Vintr - Tomas Cerveny Jr",
-    "quota1": "1.84",
-    "quota2": "1.87",
-    "set": 1
-  },
-  {
-    "orario": "16:00",
-    "giocatori": "Szymon Toborek - Jakub Komorowicz",
-    "quota1": "2.00",
-    "quota2": "1.74",
-    "set": 1
-  },
-  {
-    "orario": "16:10",
-    "giocatori": "Tomas Molin - Matej Srubar",
+    "orario": "21:35",
+    "giocatori": "Blazej Gola - Tomasz Stachera",
     "quota1": "1.81",
-    "quota2": "1.90",
-    "set": 1
-  },
-  {
-    "orario": "16:20",
-    "giocatori": "Adam Martin Rek - Daniel Hyza",
-    "quota1": "1.84",
-    "quota2": "1.84",
-    "set": 1
-  },
-  {
-    "orario": "16:55",
-    "giocatori": "Vit Benak - Tomas Vorisek",
-    "quota1": "1.80",
-    "quota2": "1.92",
-    "set": 1
-  },
-  {
-    "orario": "17:10",
-    "giocatori": "Dalibor Velky Jnr - Tomas Molin",
-    "quota1": "1.80",
-    "quota2": "1.91",
-    "set": 1
-  },
-  {
-    "orario": "17:20",
-    "giocatori": "Adam Martin Rek - Marek Kulisek",
-    "quota1": "1.92",
-    "quota2": "1.77",
-    "set": 1
-  },
-  {
-    "orario": "17:35",
-    "giocatori": "Pawel Kos - Blazej Gola",
-    "quota1": "1.89",
-    "quota2": "1.81",
-    "set": 1
-  },
-  {
-    "orario": "17:45",
-    "giocatori": "Filip Theodor - Karel Baros",
-    "quota1": "1.95",
-    "quota2": "1.76",
-    "set": 1
-  },
-  {
-    "orario": "18:00",
-    "giocatori": "Mateusz Michta - Arkadiusz Wiekiera",
-    "quota1": "1.73",
-    "quota2": "2.00",
-    "set": 1
-  },
-  {
-    "orario": "18:05",
-    "giocatori": "Petr Pesout - Jan Manhal Jr",
-    "quota1": "1.91",
-    "quota2": "1.78",
-    "set": 1
-  },
-  {
-    "orario": "18:10",
-    "giocatori": "Matej Srubar - Dalibor Velky Jnr",
-    "quota1": "1.83",
-    "quota2": "1.88",
-    "set": 1
-  },
-  {
-    "orario": "18:15",
-    "giocatori": "Ales Drozd - Tomas Ogrocki",
-    "quota1": "1.71",
-    "quota2": "1.99",
-    "set": 1
-  },
-  {
-    "orario": "18:25",
-    "giocatori": "Tomas Vorisek - Martin Stusek",
-    "quota1": "1.88",
-    "quota2": "1.82",
-    "set": 1
-  },
-  {
-    "orario": "18:35",
-    "giocatori": "Vlastimil Kaisler - Jan Vranca",
-    "quota1": "1.83",
-    "quota2": "1.90",
-    "set": 1
-  },
-  {
-    "orario": "19:25",
-    "giocatori": "David Jicha - Tomas Vorisek",
-    "quota1": "1.80",
-    "quota2": "1.91",
-    "set": 1
-  },
-  {
-    "orario": "20:05",
-    "giocatori": "Tomas Krcil - Jan Vidourek",
-    "quota1": "1.85",
-    "quota2": "1.83",
-    "set": 1
-  },
-  {
-    "orario": "20:35",
-    "giocatori": "Stanislav Kafka - Martin Jirasek",
-    "quota1": "1.76",
-    "quota2": "1.95",
-    "set": 1
-  },
-  {
-    "orario": "20:40",
-    "giocatori": "Ivan Heuman - Laurent Lasota",
-    "quota1": "1.78",
-    "quota2": "1.95",
+    "quota2": "1.87",
     "set": 1
   },
   {
     "orario": "21:40",
     "giocatori": "Ivan Heuman - Dalibor Velky Jnr",
-    "quota1": "1.86",
-    "quota2": "1.84",
+    "quota1": "1.84",
+    "quota2": "1.86",
     "set": 1
   },
   {
     "orario": "22:25",
     "giocatori": "Tomas Rein - Ondrej Hula",
-    "quota1": "1.88",
-    "quota2": "1.83",
+    "quota1": "1.79",
+    "quota2": "1.92",
     "set": 1
   },
   {
     "orario": "22:55",
     "giocatori": "Christian Kratochvil - Ondrej Hula",
-    "quota1": "1.84",
-    "quota2": "1.87",
+    "quota1": "1.72",
+    "quota2": "1.99",
     "set": 1
   },
   {
     "orario": "23:25",
     "giocatori": "Ales Krcil - Tomas Rein",
-    "quota1": "1.85",
-    "quota2": "1.85",
+    "quota1": "1.80",
+    "quota2": "1.87",
     "set": 1
   }
 ]
