@@ -1,37 +1,128 @@
 [
   {
-    "orario": "21:35",
-    "giocatori": "Blazej Gola - Tomasz Stachera",
-    "quota1": "1.81",
-    "quota2": "1.87",
+    "orario": "07:30",
+    "giocatori": "Sylwester Wloszek - Jakub Chojnacki",
+    "quota1": "1.73",
+    "quota2": "1.99",
     "set": 1
   },
   {
-    "orario": "21:40",
-    "giocatori": "Ivan Heuman - Dalibor Velky Jnr",
-    "quota1": "1.84",
-    "quota2": "1.86",
+    "orario": "07:45",
+    "giocatori": "Dominik Pawlik - Tomas Kindl",
+    "quota1": "1.77",
+    "quota2": "1.94",
     "set": 1
   },
   {
-    "orario": "22:25",
-    "giocatori": "Tomas Rein - Ondrej Hula",
+    "orario": "08:10",
+    "giocatori": "Michal Raska - Lukas Kantor",
+    "quota1": "2.00",
+    "quota2": "1.72",
+    "set": 1
+  },
+  {
+    "orario": "08:15",
+    "giocatori": "Tomas Krenek - Jan Krupnik",
+    "quota1": "1.75",
+    "quota2": "1.95",
+    "set": 1
+  },
+  {
+    "orario": "08:55",
+    "giocatori": "Filip Marat - Frantisek Balcar",
+    "quota1": "1.92",
+    "quota2": "1.79",
+    "set": 1
+  },
+  {
+    "orario": "09:25",
+    "giocatori": "Radek Muller - Adam Kral",
+    "quota1": "2.00",
+    "quota2": "1.72",
+    "set": 1
+  },
+  {
+    "orario": "09:45",
+    "giocatori": "Dominik Pawlik - Tomas Krenek",
+    "quota1": "1.88",
+    "quota2": "1.81",
+    "set": 1
+  },
+  {
+    "orario": "10:25",
+    "giocatori": "Frantisek Balcar - Radek Muller",
     "quota1": "1.79",
     "quota2": "1.92",
     "set": 1
   },
   {
-    "orario": "22:55",
-    "giocatori": "Christian Kratochvil - Ondrej Hula",
-    "quota1": "1.72",
-    "quota2": "1.99",
+    "orario": "10:55",
+    "giocatori": "Filip Marat - Radek Muller",
+    "quota1": "1.83",
+    "quota2": "1.87",
     "set": 1
   },
   {
-    "orario": "23:25",
-    "giocatori": "Ales Krcil - Tomas Rein",
-    "quota1": "1.80",
+    "orario": "11:40",
+    "giocatori": "Dalibor Velky Jnr - Radek Sedlacek",
+    "quota1": "1.84",
     "quota2": "1.87",
+    "set": 1
+  },
+  {
+    "orario": "12:10",
+    "giocatori": "Michal Raska - Tomas Kindl",
+    "quota1": "1.98",
+    "quota2": "1.74",
+    "set": 1
+  },
+  {
+    "orario": "12:15",
+    "giocatori": "Jan Skvrna - Tomas Krenek",
+    "quota1": "1.82",
+    "quota2": "1.88",
+    "set": 1
+  },
+  {
+    "orario": "12:20",
+    "giocatori": "Jan Srnka - Ondrej Knazik",
+    "quota1": "1.86",
+    "quota2": "1.85",
+    "set": 1
+  },
+  {
+    "orario": "12:40",
+    "giocatori": "Dalibor Velky Jnr - Tomas Kindl",
+    "quota1": "1.73",
+    "quota2": "2.00",
+    "set": 1
+  },
+  {
+    "orario": "12:55",
+    "giocatori": "Viktor Skokan - Vaclav Hejda Jr",
+    "quota1": "1.94",
+    "quota2": "1.76",
+    "set": 1
+  },
+  {
+    "orario": "14:35",
+    "giocatori": "Radek Neterda - Jan Vidourek",
+    "quota1": "1.76",
+    "quota2": "1.94",
+    "set": 1
+  },
+  {
+    "orario": "14:50",
+    "giocatori": "Daniel Vojna - Ondrej Knazik",
+    "quota1": "1.74",
+    "quota2": "1.98",
+    "set": 1
+  },
+  {
+    "orario": "14:55",
+    "giocatori": "Viktor Skokan - Petr Chlumsky",
+    "quota1": "1.80",
+    "quota2": "1.88",
     "set": 1
   }
 ]
