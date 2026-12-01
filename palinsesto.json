@@ -1,19 +1,5 @@
 [
   {
-    "orario": "07:30",
-    "giocatori": "Sylwester Wloszek - Jakub Chojnacki",
-    "quota1": "1.73",
-    "quota2": "1.99",
-    "set": 1
-  },
-  {
-    "orario": "07:45",
-    "giocatori": "Dominik Pawlik - Tomas Kindl",
-    "quota1": "1.77",
-    "quota2": "1.94",
-    "set": 1
-  },
-  {
     "orario": "08:10",
     "giocatori": "Michal Raska - Lukas Kantor",
     "quota1": "2.00",
@@ -23,7 +9,7 @@
   {
     "orario": "08:15",
     "giocatori": "Tomas Krenek - Jan Krupnik",
-    "quota1": "1.75",
+    "quota1": "1.77",
     "quota2": "1.95",
     "set": 1
   },
@@ -56,6 +42,13 @@
     "set": 1
   },
   {
+    "orario": "10:30",
+    "giocatori": "Szymon Radlo - Jakub Chojnacki",
+    "quota1": "1.84",
+    "quota2": "1.84",
+    "set": 1
+  },
+  {
     "orario": "10:55",
     "giocatori": "Filip Marat - Radek Muller",
     "quota1": "1.83",
@@ -66,7 +59,7 @@
     "orario": "11:40",
     "giocatori": "Dalibor Velky Jnr - Radek Sedlacek",
     "quota1": "1.84",
-    "quota2": "1.87",
+    "quota2": "1.85",
     "set": 1
   },
   {
@@ -100,7 +93,7 @@
   {
     "orario": "12:55",
     "giocatori": "Viktor Skokan - Vaclav Hejda Jr",
-    "quota1": "1.94",
+    "quota1": "1.96",
     "quota2": "1.76",
     "set": 1
   },
