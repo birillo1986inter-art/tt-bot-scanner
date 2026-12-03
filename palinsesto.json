@@ -1,22 +1,8 @@
 [
   {
-    "orario": "08:45",
-    "giocatori": "Adam Strelec - Jaroslav Sindler",
-    "quota1": "1.86",
-    "quota2": "1.84",
-    "set": 1
-  },
-  {
-    "orario": "10:00",
-    "giocatori": "Mateusz Galus - Dawid Stapor",
-    "quota1": "1.79",
-    "quota2": "1.94",
-    "set": 1
-  },
-  {
     "orario": "11:45",
     "giocatori": "Dominik Pawlik - Anton Veliiev",
-    "quota1": "1.88",
+    "quota1": "1.85",
     "quota2": "1.84",
     "set": 1
   },
@@ -30,29 +16,99 @@
   {
     "orario": "12:20",
     "giocatori": "Frantisek Dvorak - Ondrej Knazik",
-    "quota1": "1.85",
-    "quota2": "1.85",
+    "quota1": "1.80",
+    "quota2": "1.90",
     "set": 1
   },
   {
     "orario": "12:45",
     "giocatori": "Dominik Pawlik - Lukas Slavik",
     "quota1": "1.93",
-    "quota2": "1.76",
-    "set": 1
-  },
-  {
-    "orario": "12:50",
-    "giocatori": "Josef Vintr - Tomas Rein",
-    "quota1": "1.96",
-    "quota2": "1.74",
+    "quota2": "1.77",
     "set": 1
   },
   {
     "orario": "13:10",
     "giocatori": "Radek Sedlacek - Michal Raska",
-    "quota1": "1.82",
+    "quota1": "1.84",
     "quota2": "1.86",
+    "set": 1
+  },
+  {
+    "orario": "16:15",
+    "giocatori": "Tomas Molin - Laurent Lasota",
+    "quota1": "1.74",
+    "quota2": "1.98",
+    "set": 1
+  },
+  {
+    "orario": "17:25",
+    "giocatori": "Martin Stusek - Tomas Vorisek",
+    "quota1": "1.84",
+    "quota2": "1.86",
+    "set": 1
+  },
+  {
+    "orario": "17:35",
+    "giocatori": "Ondrej Pros - Milan Flesar",
+    "quota1": "1.82",
+    "quota2": "1.90",
+    "set": 1
+  },
+  {
+    "orario": "17:55",
+    "giocatori": "Ondrej Kadavy - Tomas Vorisek",
+    "quota1": "1.90",
+    "quota2": "1.81",
+    "set": 1
+  },
+  {
+    "orario": "18:10",
+    "giocatori": "Michal Moravec - Kamil Kleprlik",
+    "quota1": "1.85",
+    "quota2": "1.87",
+    "set": 1
+  },
+  {
+    "orario": "18:20",
+    "giocatori": "Frantisek Balcar - Jan Fiala",
+    "quota1": "1.88",
+    "quota2": "1.81",
+    "set": 1
+  },
+  {
+    "orario": "18:35",
+    "giocatori": "Petr Pesout - Ondrej Pros",
+    "quota1": "1.80",
+    "quota2": "1.91",
+    "set": 1
+  },
+  {
+    "orario": "19:45",
+    "giocatori": "Daniel Vitasek - Ales Cizek",
+    "quota1": "1.73",
+    "quota2": "2.01",
+    "set": 1
+  },
+  {
+    "orario": "20:40",
+    "giocatori": "Jaroslav Baca - Jan Gembala",
+    "quota1": "1.82",
+    "quota2": "1.87",
+    "set": 1
+  },
+  {
+    "orario": "21:25",
+    "giocatori": "Zbynek Vyskocil - Ondrej Hula",
+    "quota1": "1.89",
+    "quota2": "1.82",
+    "set": 1
+  },
+  {
+    "orario": "21:55",
+    "giocatori": "Zdenek Dusek - Ondrej Hula",
+    "quota1": "1.89",
+    "quota2": "1.82",
     "set": 1
   }
 ]
