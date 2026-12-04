@@ -1,51 +1,23 @@
 [
   {
-    "orario": "16:10",
-    "giocatori": "Matej Srubar - Vojtech Konvicka",
-    "quota1": "1.78",
-    "quota2": "1.92",
-    "set": 1
-  },
-  {
-    "orario": "16:30",
-    "giocatori": "Pawel Kos - Blazej Gola",
-    "quota1": "1.93",
-    "quota2": "1.78",
-    "set": 1
-  },
-  {
-    "orario": "16:45",
-    "giocatori": "Jakub Volny - Jan Przybyla",
-    "quota1": "1.89",
-    "quota2": "1.81",
-    "set": 1
-  },
-  {
-    "orario": "17:05",
-    "giocatori": "Oldrich Stehlik - Jan Rambousek",
-    "quota1": "1.72",
-    "quota2": "2.00",
-    "set": 1
-  },
-  {
     "orario": "17:10",
     "giocatori": "Adam Kanak - Matej Srubar",
-    "quota1": "1.94",
-    "quota2": "1.77",
+    "quota1": "1.98",
+    "quota2": "1.74",
     "set": 1
   },
   {
     "orario": "17:15",
     "giocatori": "Petr Chlad - Karel Baros",
-    "quota1": "1.94",
-    "quota2": "1.76",
+    "quota1": "1.98",
+    "quota2": "1.75",
     "set": 1
   },
   {
     "orario": "17:30",
     "giocatori": "Mateusz Szymanski - Karol Guzy",
-    "quota1": "1.88",
-    "quota2": "1.80",
+    "quota1": "1.92",
+    "quota2": "1.77",
     "set": 1
   },
   {
@@ -58,29 +30,22 @@
   {
     "orario": "18:00",
     "giocatori": "Blazej Gola - Mateusz Szymanski",
-    "quota1": "1.96",
-    "quota2": "1.78",
-    "set": 1
-  },
-  {
-    "orario": "18:30",
-    "giocatori": "Pawel Kos - Blazej Gola",
-    "quota1": "1.92",
-    "quota2": "1.79",
+    "quota1": "2.00",
+    "quota2": "1.73",
     "set": 1
   },
   {
     "orario": "19:45",
     "giocatori": "Ivan Heuman - Ales Cizek",
-    "quota1": "1.95",
-    "quota2": "1.76",
+    "quota1": "1.93",
+    "quota2": "1.78",
     "set": 1
   },
   {
     "orario": "20:10",
     "giocatori": "Jakub Volny - Jan Przybyla",
-    "quota1": "1.91",
-    "quota2": "1.80",
+    "quota1": "1.88",
+    "quota2": "1.82",
     "set": 1
   },
   {
@@ -100,14 +65,14 @@
   {
     "orario": "20:50",
     "giocatori": "Jean-Baptiste Cousin - Martin Boltik",
-    "quota1": "1.76",
+    "quota1": "1.74",
     "quota2": "1.96",
     "set": 1
   },
   {
     "orario": "21:10",
     "giocatori": "Michal Henzel - Jakub Volny",
-    "quota1": "1.81",
+    "quota1": "1.83",
     "quota2": "1.86",
     "set": 1
   },
@@ -121,7 +86,7 @@
   {
     "orario": "21:55",
     "giocatori": "Martin Cerny - Jachym Zacharda",
-    "quota1": "1.81",
+    "quota1": "1.83",
     "quota2": "1.89",
     "set": 1
   },
@@ -129,7 +94,7 @@
     "orario": "22:10",
     "giocatori": "Jan Przybyla - Michal Henzel",
     "quota1": "1.79",
-    "quota2": "1.92",
+    "quota2": "1.90",
     "set": 1
   },
   {
@@ -143,7 +108,7 @@
     "orario": "22:50",
     "giocatori": "Martin Boltik - Jaroslav Dohnal",
     "quota1": "1.98",
-    "quota2": "1.74",
+    "quota2": "1.72",
     "set": 1
   }
 ]
