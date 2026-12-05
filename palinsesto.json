@@ -1,40 +1,5 @@
 [
   {
-    "orario": "15:55",
-    "giocatori": "Vojtech Koutnik - Ondrej Knazik",
-    "quota1": "1.76",
-    "quota2": "1.93",
-    "set": 1
-  },
-  {
-    "orario": "16:35",
-    "giocatori": "Simon Mezlik - Miroslav Cyrus",
-    "quota1": "1.74",
-    "quota2": "1.98",
-    "set": 1
-  },
-  {
-    "orario": "16:45",
-    "giocatori": "Michal Macurak - Jakub Travnicek",
-    "quota1": "1.72",
-    "quota2": "2.00",
-    "set": 1
-  },
-  {
-    "orario": "17:10",
-    "giocatori": "Tomas Ogrocki - Jaroslav Sindler",
-    "quota1": "1.80",
-    "quota2": "1.90",
-    "set": 1
-  },
-  {
-    "orario": "17:15",
-    "giocatori": "Radek Benes - Dominik Pawlik",
-    "quota1": "1.83",
-    "quota2": "1.88",
-    "set": 1
-  },
-  {
     "orario": "17:25",
     "giocatori": "Ondrej Varecka - Adam Kral",
     "quota1": "1.74",
@@ -44,8 +9,8 @@
   {
     "orario": "17:35",
     "giocatori": "Matyas Rojka - Simon Mezlik",
-    "quota1": "1.89",
-    "quota2": "1.81",
+    "quota1": "1.93",
+    "quota2": "1.77",
     "set": 1
   },
   {
@@ -58,7 +23,7 @@
   {
     "orario": "17:45",
     "giocatori": "Jakub Travnicek - Dominik Pawlik",
-    "quota1": "1.71",
+    "quota1": "1.73",
     "quota2": "2.00",
     "set": 1
   },
@@ -79,7 +44,7 @@
   {
     "orario": "18:15",
     "giocatori": "Michal Macurak - Radek Benes",
-    "quota1": "1.93",
+    "quota1": "1.95",
     "quota2": "1.78",
     "set": 1
   },
@@ -100,8 +65,15 @@
   {
     "orario": "18:55",
     "giocatori": "Jakub Dvorak - Ondrej Varecka",
-    "quota1": "1.91",
-    "quota2": "1.78",
+    "quota1": "1.93",
+    "quota2": "1.76",
+    "set": 1
+  },
+  {
+    "orario": "19:05",
+    "giocatori": "Arkadiusz Wiekiera - Jakub Caban",
+    "quota1": "1.83",
+    "quota2": "1.88",
     "set": 1
   },
   {
@@ -121,7 +93,7 @@
   {
     "orario": "20:40",
     "giocatori": "Jan Przybyla - Tomas Ogrocki",
-    "quota1": "1.75",
+    "quota1": "1.77",
     "quota2": "1.94",
     "set": 1
   },
