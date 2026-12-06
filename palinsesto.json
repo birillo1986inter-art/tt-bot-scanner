@@ -1,44 +1,16 @@
 [
   {
-    "orario": "16:10",
-    "giocatori": "Patrik Sturma - Patrik Jokiel",
-    "quota1": "2.00",
-    "quota2": "1.72",
-    "set": 1
-  },
-  {
-    "orario": "16:20",
-    "giocatori": "Jaroslav Dohnal - Vojtech Koutnik",
-    "quota1": "1.79",
-    "quota2": "1.94",
-    "set": 1
-  },
-  {
-    "orario": "17:05",
-    "giocatori": "Stepan Vyskocil - Jan Ruzicka",
-    "quota1": "1.89",
-    "quota2": "1.83",
-    "set": 1
-  },
-  {
-    "orario": "17:10",
-    "giocatori": "Michal Hudecek - Patrik Sturma",
-    "quota1": "1.85",
-    "quota2": "1.84",
-    "set": 1
-  },
-  {
-    "orario": "17:20",
-    "giocatori": "Jaroslav Dohnal - Daniel Zelezny",
-    "quota1": "1.89",
-    "quota2": "1.82",
-    "set": 1
-  },
-  {
     "orario": "17:40",
     "giocatori": "Ivan Jemelka - Patrik Sturma",
-    "quota1": "1.98",
-    "quota2": "1.74",
+    "quota1": "2.00",
+    "quota2": "1.71",
+    "set": 1
+  },
+  {
+    "orario": "18:10",
+    "giocatori": "Patrik Jokiel - Michal Hudecek",
+    "quota1": "1.73",
+    "quota2": "2.00",
     "set": 1
   },
   {
