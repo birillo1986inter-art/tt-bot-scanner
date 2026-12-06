@@ -1,9 +1,100 @@
 [
   {
-    "orario": "23:35",
-    "giocatori": "Jakub Caban - Jakub Komorowicz",
-    "quota1": "1.71",
-    "quota2": "2.00",
+    "orario": "09:20",
+    "giocatori": "Jakub Dvorak - Jan Fiala",
+    "quota1": "1.92",
+    "quota2": "1.78",
+    "set": 1
+  },
+  {
+    "orario": "09:25",
+    "giocatori": "Joel Mathias Hlavenka - Vojtech Koutnik",
+    "quota1": "1.80",
+    "quota2": "1.90",
+    "set": 1
+  },
+  {
+    "orario": "09:40",
+    "giocatori": "Lukas Stempak - Lukas Krupnik Jnr",
+    "quota1": "1.80",
+    "quota2": "1.91",
+    "set": 1
+  },
+  {
+    "orario": "10:05",
+    "giocatori": "Karol Guzy - Damian Bucko",
+    "quota1": "1.80",
+    "quota2": "1.90",
+    "set": 1
+  },
+  {
+    "orario": "10:10",
+    "giocatori": "Jakub Lysek - Martin Sobota",
+    "quota1": "1.93",
+    "quota2": "1.77",
+    "set": 1
+  },
+  {
+    "orario": "10:15",
+    "giocatori": "Jiri Skalicky - Anton Veliiev",
+    "quota1": "1.80",
+    "quota2": "1.90",
+    "set": 1
+  },
+  {
+    "orario": "10:20",
+    "giocatori": "Jakub Dvorak - Zdenek Zahradka",
+    "quota1": "1.85",
+    "quota2": "1.85",
+    "set": 1
+  },
+  {
+    "orario": "10:25",
+    "giocatori": "Zdenek Muhlhauser - Joel Mathias Hlavenka",
+    "quota1": "2.00",
+    "quota2": "1.72",
+    "set": 1
+  },
+  {
+    "orario": "10:50",
+    "giocatori": "Jan Fiala - Jonas Kulveit",
+    "quota1": "1.89",
+    "quota2": "1.81",
+    "set": 1
+  },
+  {
+    "orario": "10:55",
+    "giocatori": "Petr Vodal - Joel Mathias Hlavenka",
+    "quota1": "1.90",
+    "quota2": "1.80",
+    "set": 1
+  },
+  {
+    "orario": "13:35",
+    "giocatori": "Jan Muska - Oldrich Stehlik",
+    "quota1": "1.88",
+    "quota2": "1.81",
+    "set": 1
+  },
+  {
+    "orario": "13:50",
+    "giocatori": "Christian Kratochvil - Vaclav Lopata",
+    "quota1": "1.80",
+    "quota2": "1.90",
+    "set": 1
+  },
+  {
+    "orario": "14:15",
+    "giocatori": "Daniel Vitasek - Erik Precek",
+    "quota1": "1.86",
+    "quota2": "1.85",
+    "set": 1
+  },
+  {
+    "orario": "14:50",
+    "giocatori": "Ales Brandtl Jr - Christian Kratochvil",
+    "quota1": "1.80",
+    "quota2": "1.90",
     "set": 1
   }
 ]
