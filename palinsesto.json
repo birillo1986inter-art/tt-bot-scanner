@@ -1,12 +1,5 @@
 [
   {
-    "orario": "07:40",
-    "giocatori": "Lukas Slavik - Tomas Kindl",
-    "quota1": "1.74",
-    "quota2": "1.97",
-    "set": 1
-  },
-  {
     "orario": "08:15",
     "giocatori": "Peter Chvojka - Adam Strelec",
     "quota1": "1.86",
@@ -16,78 +9,85 @@
   {
     "orario": "08:45",
     "giocatori": "Petr Chlad - Adam Strelec",
-    "quota1": "1.75",
-    "quota2": "1.97",
-    "set": 1
-  },
-  {
-    "orario": "08:55",
-    "giocatori": "Radek Muller - Adam Kral",
-    "quota1": "2.01",
-    "quota2": "1.72",
+    "quota1": "1.73",
+    "quota2": "1.99",
     "set": 1
   },
   {
     "orario": "09:25",
     "giocatori": "Martin Filipek - Filip Marat",
-    "quota1": "1.91",
-    "quota2": "1.80",
+    "quota1": "1.96",
+    "quota2": "1.75",
+    "set": 1
+  },
+  {
+    "orario": "09:30",
+    "giocatori": "Szymon Radlo - Jakub Chojnacki",
+    "quota1": "1.83",
+    "quota2": "1.82",
     "set": 1
   },
   {
     "orario": "09:40",
     "giocatori": "Lukas Slavik - Tomas Krenek",
-    "quota1": "1.95",
-    "quota2": "1.76",
+    "quota1": "1.97",
+    "quota2": "1.74",
+    "set": 1
+  },
+  {
+    "orario": "10:25",
+    "giocatori": "Adam Kral - Martin Filipek",
+    "quota1": "1.98",
+    "quota2": "1.73",
+    "set": 1
+  },
+  {
+    "orario": "10:30",
+    "giocatori": "Jakub Chojnacki - Pawel Gola",
+    "quota1": "1.96",
+    "quota2": "1.73",
     "set": 1
   },
   {
     "orario": "10:55",
     "giocatori": "Radek Muller - Martin Filipek",
-    "quota1": "1.80",
-    "quota2": "1.91",
+    "quota1": "1.77",
+    "quota2": "1.92",
     "set": 1
   },
   {
-    "orario": "11:40",
-    "giocatori": "Radek Benes - Bruno Mrowetz",
-    "quota1": "2.00",
-    "quota2": "1.72",
+    "orario": "12:10",
+    "giocatori": "Lukas Slavik - Tomas Krenek",
+    "quota1": "1.97",
+    "quota2": "1.75",
     "set": 1
   },
   {
     "orario": "12:40",
     "giocatori": "Radek Benes - Tomas Krenek",
-    "quota1": "1.85",
-    "quota2": "1.84",
+    "quota1": "1.88",
+    "quota2": "1.81",
     "set": 1
   },
   {
     "orario": "12:50",
     "giocatori": "Vaclav Nadvornik - David Vesecky",
-    "quota1": "1.84",
+    "quota1": "1.86",
     "quota2": "1.84",
     "set": 1
   },
   {
     "orario": "13:10",
     "giocatori": "Bruno Mrowetz - Lukas Slavik",
-    "quota1": "2.00",
-    "quota2": "1.72",
+    "quota1": "1.95",
+    "quota2": "1.77",
     "set": 1
   },
   {
     "orario": "13:25",
     "giocatori": "Matej Beran - Pavel Rissky",
-    "quota1": "1.84",
-    "quota2": "1.85",
-    "set": 1
-  },
-  {
-    "orario": "13:35",
-    "giocatori": "Martin Chmelicek - Jan Ruzicka",
-    "quota1": "1.84",
-    "quota2": "1.84",
+    "quota1": "1.87",
+    "quota2": "1.82",
     "set": 1
   },
   {
@@ -100,22 +100,15 @@
   {
     "orario": "13:55",
     "giocatori": "Vaclav Hejda Jr - Pavel Rissky",
-    "quota1": "1.90",
-    "quota2": "1.80",
+    "quota1": "1.94",
+    "quota2": "1.76",
     "set": 1
   },
   {
     "orario": "14:10",
     "giocatori": "Tomas Krenek - Bruno Mrowetz",
-    "quota1": "1.72",
-    "quota2": "2.00",
-    "set": 1
-  },
-  {
-    "orario": "14:35",
-    "giocatori": "Jan Vidourek - Martin Chmelicek",
-    "quota1": "1.72",
-    "quota2": "2.00",
+    "quota1": "1.75",
+    "quota2": "1.97",
     "set": 1
   },
   {
