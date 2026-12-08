@@ -1,93 +1,30 @@
 [
   {
-    "orario": "16:00",
-    "giocatori": "Arkadiusz Wiekiera - Kamil Kos",
-    "quota1": "1.95",
-    "quota2": "1.75",
+    "orario": "20:35",
+    "giocatori": "Jan Ruzicka - Ladislav Vosyka",
+    "quota1": "1.84",
+    "quota2": "1.87",
     "set": 1
   },
   {
-    "orario": "16:40",
-    "giocatori": "Karel Baros - Filip Theodor",
-    "quota1": "1.80",
-    "quota2": "1.89",
-    "set": 1
-  },
-  {
-    "orario": "16:45",
-    "giocatori": "Frantisek Chaloupka - Matej Srubar",
-    "quota1": "1.73",
-    "quota2": "2.01",
-    "set": 1
-  },
-  {
-    "orario": "17:05",
-    "giocatori": "Jan Ruzicka - Jan Vidourek",
-    "quota1": "1.72",
-    "quota2": "2.01",
-    "set": 1
-  },
-  {
-    "orario": "17:10",
-    "giocatori": "Jakub Volny - Kamil Przeczek",
-    "quota1": "1.95",
-    "quota2": "1.75",
-    "set": 1
-  },
-  {
-    "orario": "17:40",
-    "giocatori": "Karel Baros - Kamil Przeczek",
-    "quota1": "1.89",
-    "quota2": "1.82",
-    "set": 1
-  },
-  {
-    "orario": "17:55",
-    "giocatori": "Ondrej Fiklik - Jiri Volek",
-    "quota1": "1.94",
-    "quota2": "1.78",
-    "set": 1
-  },
-  {
-    "orario": "18:10",
-    "giocatori": "Filip Theodor - Jakub Volny",
+    "orario": "21:30",
+    "giocatori": "Kamil Pasek - Kamil Kos",
     "quota1": "1.92",
-    "quota2": "1.78",
-    "set": 1
-  },
-  {
-    "orario": "18:55",
-    "giocatori": "Ondrej Fiklik - Martin Sulc",
-    "quota1": "1.99",
-    "quota2": "1.73",
-    "set": 1
-  },
-  {
-    "orario": "19:25",
-    "giocatori": "Jiri Volek - Pavel Rissky",
-    "quota1": "1.85",
-    "quota2": "1.83",
-    "set": 1
-  },
-  {
-    "orario": "20:10",
-    "giocatori": "Kamil Przeczek - Tomas Ogrocki",
-    "quota1": "1.72",
-    "quota2": "2.00",
-    "set": 1
-  },
-  {
-    "orario": "20:20",
-    "giocatori": "Jean-Baptiste Cousin - Ondrej Knazik",
-    "quota1": "1.82",
-    "quota2": "1.86",
+    "quota2": "1.79",
     "set": 1
   },
   {
     "orario": "21:40",
     "giocatori": "Karel Zeman - Kamil Przeczek",
-    "quota1": "1.84",
+    "quota1": "1.86",
     "quota2": "1.85",
+    "set": 1
+  },
+  {
+    "orario": "22:05",
+    "giocatori": "Martin Jirasek - Jan Ruzicka",
+    "quota1": "1.78",
+    "quota2": "1.93",
     "set": 1
   },
   {
@@ -95,13 +32,6 @@
     "giocatori": "Tomas Ogrocki - Jiri Vanous",
     "quota1": "1.77",
     "quota2": "1.93",
-    "set": 1
-  },
-  {
-    "orario": "22:15",
-    "giocatori": "Jaroslav Baca - David Stusek",
-    "quota1": "1.80",
-    "quota2": "1.90",
     "set": 1
   },
   {
