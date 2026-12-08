@@ -1,9 +1,107 @@
 [
   {
-    "orario": "22:35",
-    "giocatori": "Tomas Krcil - Jan Vidourek",
+    "orario": "08:10",
+    "giocatori": "Michal Raska - Ivan Heuman",
+    "quota1": "2.01",
+    "quota2": "1.71",
+    "set": 1
+  },
+  {
+    "orario": "08:15",
+    "giocatori": "Adam Strelec - Jaroslav Sindler",
+    "quota1": "1.79",
+    "quota2": "1.92",
+    "set": 1
+  },
+  {
+    "orario": "08:40",
+    "giocatori": "Daniel Vitasek - Ivan Heuman",
     "quota1": "1.89",
     "quota2": "1.81",
+    "set": 1
+  },
+  {
+    "orario": "09:10",
+    "giocatori": "Radek Sedlacek - Michal Raska",
+    "quota1": "1.72",
+    "quota2": "2.01",
+    "set": 1
+  },
+  {
+    "orario": "09:25",
+    "giocatori": "Pavel Benes - Jan Kocab",
+    "quota1": "1.75",
+    "quota2": "1.97",
+    "set": 1
+  },
+  {
+    "orario": "10:10",
+    "giocatori": "Ivan Heuman - Radek Sedlacek",
+    "quota1": "1.75",
+    "quota2": "1.95",
+    "set": 1
+  },
+  {
+    "orario": "10:15",
+    "giocatori": "Jaroslav Sindler - Patrik Jokiel",
+    "quota1": "1.84",
+    "quota2": "1.85",
+    "set": 1
+  },
+  {
+    "orario": "12:15",
+    "giocatori": "Jaroslav Sindler - Lukas Zustina",
+    "quota1": "1.80",
+    "quota2": "1.90",
+    "set": 1
+  },
+  {
+    "orario": "12:20",
+    "giocatori": "Vaclav Hejda Jr - Ondrej Fiklik",
+    "quota1": "1.89",
+    "quota2": "1.82",
+    "set": 1
+  },
+  {
+    "orario": "12:50",
+    "giocatori": "Pavel Rissky - Adam Martin Rek",
+    "quota1": "1.89",
+    "quota2": "1.81",
+    "set": 1
+  },
+  {
+    "orario": "13:25",
+    "giocatori": "Radek Muller - Frantisek Balcar",
+    "quota1": "1.93",
+    "quota2": "1.77",
+    "set": 1
+  },
+  {
+    "orario": "13:45",
+    "giocatori": "Petr Chlad - Jaroslav Sindler",
+    "quota1": "1.79",
+    "quota2": "1.92",
+    "set": 1
+  },
+  {
+    "orario": "14:05",
+    "giocatori": "Radek Neterda - Jan Vidourek",
+    "quota1": "1.74",
+    "quota2": "1.98",
+    "set": 1
+  },
+  {
+    "orario": "14:20",
+    "giocatori": "Vaclav Hejda Jr - Pavel Rissky",
+    "quota1": "1.91",
+    "quota2": "1.79",
+    "set": 1
+  },
+  {
+    "orario": "14:55",
+    "giocatori": "Adam Kral - Radek Muller",
+    "quota1": "1.74",
+    "quota2": "1.98",
     "set": 1
   }
 ]
