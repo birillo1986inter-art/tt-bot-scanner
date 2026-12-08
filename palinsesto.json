@@ -9,8 +9,8 @@
   {
     "orario": "08:15",
     "giocatori": "Adam Strelec - Jaroslav Sindler",
-    "quota1": "1.79",
-    "quota2": "1.92",
+    "quota1": "1.85",
+    "quota2": "1.85",
     "set": 1
   },
   {
@@ -35,6 +35,13 @@
     "set": 1
   },
   {
+    "orario": "09:30",
+    "giocatori": "Szymon Radlo - Bartlomiej Molka",
+    "quota1": "1.82",
+    "quota2": "1.84",
+    "set": 1
+  },
+  {
     "orario": "10:10",
     "giocatori": "Ivan Heuman - Radek Sedlacek",
     "quota1": "1.75",
@@ -44,8 +51,8 @@
   {
     "orario": "10:15",
     "giocatori": "Jaroslav Sindler - Patrik Jokiel",
-    "quota1": "1.84",
-    "quota2": "1.85",
+    "quota1": "1.86",
+    "quota2": "1.81",
     "set": 1
   },
   {
