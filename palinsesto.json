@@ -2,43 +2,85 @@
   {
     "orario": "08:15",
     "giocatori": "Lukas Slavik - Dominik Pawlik",
-    "quota1": "1.84",
-    "quota2": "1.85",
+    "quota1": "1.92",
+    "quota2": "1.79",
+    "set": 1
+  },
+  {
+    "orario": "08:30",
+    "giocatori": "Bartlomiej Molka - Szymon Radlo",
+    "quota1": "1.93",
+    "quota2": "1.74",
     "set": 1
   },
   {
     "orario": "08:45",
     "giocatori": "Jan Skvrna - Dominik Pawlik",
-    "quota1": "1.78",
+    "quota1": "1.77",
     "quota2": "1.95",
     "set": 1
   },
   {
-    "orario": "09:15",
-    "giocatori": "Jan Gembala - Lukas Slavik",
-    "quota1": "1.89",
-    "quota2": "1.84",
+    "orario": "09:00",
+    "giocatori": "Mateusz Galus - Dawid Stapor",
+    "quota1": "1.78",
+    "quota2": "1.94",
     "set": 1
   },
   {
     "orario": "09:25",
     "giocatori": "Martin Cerny - Vaclav Nadvornik",
-    "quota1": "1.91",
-    "quota2": "1.82",
+    "quota1": "1.94",
+    "quota2": "1.77",
+    "set": 1
+  },
+  {
+    "orario": "09:40",
+    "giocatori": "Adam Strelec - David Osvald",
+    "quota1": "1.99",
+    "quota2": "1.72",
+    "set": 1
+  },
+  {
+    "orario": "09:45",
+    "giocatori": "Jan Skvrna - Lukas Slavik",
+    "quota1": "1.73",
+    "quota2": "1.99",
+    "set": 1
+  },
+  {
+    "orario": "10:00",
+    "giocatori": "Bartlomiej Molka - Dawid Stapor",
+    "quota1": "1.88",
+    "quota2": "1.79",
     "set": 1
   },
   {
     "orario": "10:15",
     "giocatori": "Dominik Pawlik - Jan Gembala",
-    "quota1": "1.85",
+    "quota1": "1.83",
     "quota2": "1.86",
+    "set": 1
+  },
+  {
+    "orario": "10:30",
+    "giocatori": "Mateusz Galus - Szymon Radlo",
+    "quota1": "1.77",
+    "quota2": "1.89",
+    "set": 1
+  },
+  {
+    "orario": "12:15",
+    "giocatori": "Jan Skvrna - Lukas Slavik",
+    "quota1": "1.75",
+    "quota2": "1.96",
     "set": 1
   },
   {
     "orario": "12:50",
     "giocatori": "Frantisek Dvorak - Josef Vintr",
     "quota1": "1.74",
-    "quota2": "2.00",
+    "quota2": "1.99",
     "set": 1
   },
   {
@@ -53,6 +95,13 @@
     "giocatori": "Tomas Cerveny Jr - Josef Vintr",
     "quota1": "1.86",
     "quota2": "1.84",
+    "set": 1
+  },
+  {
+    "orario": "13:45",
+    "giocatori": "Jan Lisztvan - Jan Skvrna",
+    "quota1": "1.73",
+    "quota2": "2.00",
     "set": 1
   }
 ]
