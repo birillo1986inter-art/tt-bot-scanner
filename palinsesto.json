@@ -1,12 +1,5 @@
 [
   {
-    "orario": "07:30",
-    "giocatori": "Pawel Gola - Jakub Chojnacki",
-    "quota1": "1.80",
-    "quota2": "1.88",
-    "set": 1
-  },
-  {
     "orario": "08:00",
     "giocatori": "Szymon Radlo - Jakub Chojnacki",
     "quota1": "1.81",
@@ -17,7 +10,7 @@
     "orario": "08:15",
     "giocatori": "Dalibor Velky Jnr - Tomas Kindl",
     "quota1": "1.79",
-    "quota2": "1.90",
+    "quota2": "1.92",
     "set": 1
   },
   {
@@ -37,8 +30,8 @@
   {
     "orario": "10:10",
     "giocatori": "Jakub Volny - Patrik Jokiel",
-    "quota1": "1.73",
-    "quota2": "1.99",
+    "quota1": "1.77",
+    "quota2": "1.94",
     "set": 1
   },
   {
@@ -72,8 +65,8 @@
   {
     "orario": "13:25",
     "giocatori": "Frantisek Balcar - Vojtech Koutnik",
-    "quota1": "1.95",
-    "quota2": "1.75",
+    "quota1": "1.89",
+    "quota2": "1.81",
     "set": 1
   },
   {
