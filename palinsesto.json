@@ -1,114 +1,128 @@
 [
   {
-    "orario": "08:00",
-    "giocatori": "Szymon Radlo - Jakub Chojnacki",
-    "quota1": "1.81",
-    "quota2": "1.83",
+    "orario": "16:20",
+    "giocatori": "Zdenek Zahradka - Jiri Cerny",
+    "quota1": "1.98",
+    "quota2": "1.73",
     "set": 1
   },
   {
-    "orario": "08:15",
-    "giocatori": "Dalibor Velky Jnr - Tomas Kindl",
-    "quota1": "1.79",
-    "quota2": "1.92",
+    "orario": "16:40",
+    "giocatori": "Matej Srubar - Michal Raska",
+    "quota1": "1.83",
+    "quota2": "1.89",
     "set": 1
   },
   {
-    "orario": "08:40",
-    "giocatori": "Jan Przybyla - Jakub Volny",
-    "quota1": "1.81",
-    "quota2": "1.91",
-    "set": 1
-  },
-  {
-    "orario": "09:45",
-    "giocatori": "Radek Benes - Dalibor Velky Jnr",
-    "quota1": "1.87",
-    "quota2": "1.82",
-    "set": 1
-  },
-  {
-    "orario": "10:10",
-    "giocatori": "Jakub Volny - Patrik Jokiel",
+    "orario": "16:55",
+    "giocatori": "Ondrej Kadavy - Tomas Flicek",
     "quota1": "1.77",
-    "quota2": "1.94",
+    "quota2": "1.95",
     "set": 1
   },
   {
-    "orario": "12:10",
-    "giocatori": "Ales Drozd - Jakub Volny",
+    "orario": "17:15",
+    "giocatori": "Jan Gembala - Petr Vicherek",
+    "quota1": "1.89",
+    "quota2": "1.81",
+    "set": 1
+  },
+  {
+    "orario": "17:30",
+    "giocatori": "Mateusz Szymanski - Karol Guzy",
+    "quota1": "1.79",
+    "quota2": "1.93",
+    "set": 1
+  },
+  {
+    "orario": "17:35",
+    "giocatori": "Tomas Trnka - Martin Mastera",
     "quota1": "1.75",
     "quota2": "1.96",
     "set": 1
   },
   {
-    "orario": "12:45",
-    "giocatori": "Tomas Krenek - Bruno Mrowetz",
+    "orario": "18:05",
+    "giocatori": "Anton Veliiev - Martin Mastera",
     "quota1": "1.84",
     "quota2": "1.84",
     "set": 1
   },
   {
-    "orario": "13:05",
-    "giocatori": "Jan Ruzicka - Martin Jirasek",
-    "quota1": "2.00",
-    "quota2": "1.73",
-    "set": 1
-  },
-  {
-    "orario": "13:15",
-    "giocatori": "Michal Raska - Dalibor Velky Jnr",
-    "quota1": "1.76",
-    "quota2": "1.95",
-    "set": 1
-  },
-  {
-    "orario": "13:25",
-    "giocatori": "Frantisek Balcar - Vojtech Koutnik",
-    "quota1": "1.89",
-    "quota2": "1.81",
-    "set": 1
-  },
-  {
-    "orario": "13:50",
-    "giocatori": "Joel Mathias Hlavenka - Petr Kubat",
-    "quota1": "1.73",
-    "quota2": "1.99",
-    "set": 1
-  },
-  {
-    "orario": "13:55",
-    "giocatori": "Martin Filipek - Vojtech Koutnik",
-    "quota1": "1.91",
-    "quota2": "1.82",
-    "set": 1
-  },
-  {
-    "orario": "14:05",
-    "giocatori": "Jan Ruzicka - Radek Neterda",
-    "quota1": "1.91",
-    "quota2": "1.82",
-    "set": 1
-  },
-  {
-    "orario": "14:10",
-    "giocatori": "Jakub Volny - Lukas Krupnik Jnr",
-    "quota1": "1.84",
+    "orario": "18:10",
+    "giocatori": "Michal Raska - Michal Moravec",
+    "quota1": "1.85",
     "quota2": "1.86",
     "set": 1
   },
   {
-    "orario": "14:25",
-    "giocatori": "Petr Chlumsky - Frantisek Balcar",
+    "orario": "18:20",
+    "giocatori": "Zdenek Zahradka - Jakub Dvorak",
     "quota1": "1.89",
-    "quota2": "1.81",
+    "quota2": "1.82",
     "set": 1
   },
   {
-    "orario": "15:25",
-    "giocatori": "Vojtech Koutnik - Petr Chlumsky",
-    "quota1": "1.87",
-    "quota2": "1.83",
+    "orario": "18:25",
+    "giocatori": "Tomas Flicek - Lukas Soucek",
+    "quota1": "1.74",
+    "quota2": "1.98",
+    "set": 1
+  },
+  {
+    "orario": "19:25",
+    "giocatori": "Tomas Vorisek - Tomas Flicek",
+    "quota1": "1.84",
+    "quota2": "1.87",
+    "set": 1
+  },
+  {
+    "orario": "19:45",
+    "giocatori": "Patrik Marsalek - Daniel Branny",
+    "quota1": "1.74",
+    "quota2": "1.98",
+    "set": 1
+  },
+  {
+    "orario": "20:05",
+    "giocatori": "Richard Vavricka - Tomas Krcil",
+    "quota1": "1.74",
+    "quota2": "1.98",
+    "set": 1
+  },
+  {
+    "orario": "20:40",
+    "giocatori": "Ivan Jemelka - Radomir Benesz",
+    "quota1": "1.73",
+    "quota2": "2.02",
+    "set": 1
+  },
+  {
+    "orario": "20:45",
+    "giocatori": "Patrik Marsalek - Adam Kanak",
+    "quota1": "1.82",
+    "quota2": "1.86",
+    "set": 1
+  },
+  {
+    "orario": "21:20",
+    "giocatori": "Radek Zeman - Zdenek Dusek",
+    "quota1": "1.84",
+    "quota2": "1.88",
+    "set": 1
+  },
+  {
+    "orario": "22:10",
+    "giocatori": "Radomir Benesz - Jaroslav Neuwirth Jr",
+    "quota1": "1.73",
+    "quota2": "2.00",
+    "set": 1
+  },
+  {
+    "orario": "23:25",
+    "giocatori": "Filip Strejc - Martin Stusek",
+    "quota1": "1.82",
+    "quota2": "1.89",
     "set": 1
   }
 ]
