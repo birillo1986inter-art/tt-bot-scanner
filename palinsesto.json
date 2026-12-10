@@ -1,30 +1,51 @@
 [
   {
+    "orario": "07:30",
+    "giocatori": "Pawel Gola - Jakub Chojnacki",
+    "quota1": "1.80",
+    "quota2": "1.88",
+    "set": 1
+  },
+  {
+    "orario": "08:00",
+    "giocatori": "Szymon Radlo - Jakub Chojnacki",
+    "quota1": "1.81",
+    "quota2": "1.83",
+    "set": 1
+  },
+  {
     "orario": "08:15",
     "giocatori": "Dalibor Velky Jnr - Tomas Kindl",
-    "quota1": "1.77",
-    "quota2": "1.92",
+    "quota1": "1.79",
+    "quota2": "1.90",
     "set": 1
   },
   {
     "orario": "08:40",
     "giocatori": "Jan Przybyla - Jakub Volny",
-    "quota1": "1.79",
+    "quota1": "1.81",
     "quota2": "1.91",
     "set": 1
   },
   {
     "orario": "09:45",
     "giocatori": "Radek Benes - Dalibor Velky Jnr",
-    "quota1": "1.80",
-    "quota2": "1.91",
+    "quota1": "1.87",
+    "quota2": "1.82",
+    "set": 1
+  },
+  {
+    "orario": "10:10",
+    "giocatori": "Jakub Volny - Patrik Jokiel",
+    "quota1": "1.73",
+    "quota2": "1.99",
     "set": 1
   },
   {
     "orario": "12:10",
     "giocatori": "Ales Drozd - Jakub Volny",
-    "quota1": "1.83",
-    "quota2": "1.85",
+    "quota1": "1.75",
+    "quota2": "1.96",
     "set": 1
   },
   {
@@ -35,24 +56,66 @@
     "set": 1
   },
   {
-    "orario": "12:50",
-    "giocatori": "Petr Kubat - Frantisek Dvorak",
+    "orario": "13:05",
+    "giocatori": "Jan Ruzicka - Martin Jirasek",
     "quota1": "2.00",
-    "quota2": "1.72",
+    "quota2": "1.73",
+    "set": 1
+  },
+  {
+    "orario": "13:15",
+    "giocatori": "Michal Raska - Dalibor Velky Jnr",
+    "quota1": "1.76",
+    "quota2": "1.95",
+    "set": 1
+  },
+  {
+    "orario": "13:25",
+    "giocatori": "Frantisek Balcar - Vojtech Koutnik",
+    "quota1": "1.95",
+    "quota2": "1.75",
+    "set": 1
+  },
+  {
+    "orario": "13:50",
+    "giocatori": "Joel Mathias Hlavenka - Petr Kubat",
+    "quota1": "1.73",
+    "quota2": "1.99",
+    "set": 1
+  },
+  {
+    "orario": "13:55",
+    "giocatori": "Martin Filipek - Vojtech Koutnik",
+    "quota1": "1.91",
+    "quota2": "1.82",
     "set": 1
   },
   {
     "orario": "14:05",
     "giocatori": "Jan Ruzicka - Radek Neterda",
-    "quota1": "2.00",
-    "quota2": "1.72",
+    "quota1": "1.91",
+    "quota2": "1.82",
     "set": 1
   },
   {
     "orario": "14:10",
     "giocatori": "Jakub Volny - Lukas Krupnik Jnr",
-    "quota1": "1.80",
-    "quota2": "1.91",
+    "quota1": "1.84",
+    "quota2": "1.86",
+    "set": 1
+  },
+  {
+    "orario": "14:25",
+    "giocatori": "Petr Chlumsky - Frantisek Balcar",
+    "quota1": "1.89",
+    "quota2": "1.81",
+    "set": 1
+  },
+  {
+    "orario": "15:25",
+    "giocatori": "Vojtech Koutnik - Petr Chlumsky",
+    "quota1": "1.87",
+    "quota2": "1.83",
     "set": 1
   }
 ]
