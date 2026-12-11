@@ -1,128 +1,100 @@
 [
   {
-    "orario": "16:20",
-    "giocatori": "Zdenek Zahradka - Jiri Cerny",
-    "quota1": "1.98",
-    "quota2": "1.73",
-    "set": 1
-  },
-  {
-    "orario": "16:40",
-    "giocatori": "Matej Srubar - Michal Raska",
-    "quota1": "1.83",
-    "quota2": "1.89",
-    "set": 1
-  },
-  {
-    "orario": "16:55",
-    "giocatori": "Ondrej Kadavy - Tomas Flicek",
-    "quota1": "1.77",
-    "quota2": "1.95",
-    "set": 1
-  },
-  {
-    "orario": "17:15",
-    "giocatori": "Jan Gembala - Petr Vicherek",
-    "quota1": "1.89",
-    "quota2": "1.81",
-    "set": 1
-  },
-  {
-    "orario": "17:30",
-    "giocatori": "Mateusz Szymanski - Karol Guzy",
-    "quota1": "1.79",
-    "quota2": "1.93",
-    "set": 1
-  },
-  {
-    "orario": "17:35",
-    "giocatori": "Tomas Trnka - Martin Mastera",
-    "quota1": "1.75",
-    "quota2": "1.96",
-    "set": 1
-  },
-  {
-    "orario": "18:05",
-    "giocatori": "Anton Veliiev - Martin Mastera",
-    "quota1": "1.84",
-    "quota2": "1.84",
-    "set": 1
-  },
-  {
-    "orario": "18:10",
-    "giocatori": "Michal Raska - Michal Moravec",
+    "orario": "07:45",
+    "giocatori": "Lukas Slavik - Tomas Kindl",
     "quota1": "1.85",
-    "quota2": "1.86",
+    "quota2": "1.85",
     "set": 1
   },
   {
-    "orario": "18:20",
-    "giocatori": "Zdenek Zahradka - Jakub Dvorak",
+    "orario": "08:45",
+    "giocatori": "Lukas Slavik - Michal Raska",
+    "quota1": "1.72",
+    "quota2": "2.01",
+    "set": 1
+  },
+  {
+    "orario": "09:10",
+    "giocatori": "Ales Cizek - Bruno Mrowetz",
+    "quota1": "1.85",
+    "quota2": "1.85",
+    "set": 1
+  },
+  {
+    "orario": "09:45",
+    "giocatori": "Lukas Slavik - Tomas Krenek",
+    "quota1": "1.81",
+    "quota2": "1.90",
+    "set": 1
+  },
+  {
+    "orario": "10:15",
+    "giocatori": "Michal Raska - Tomas Kindl",
     "quota1": "1.89",
-    "quota2": "1.82",
+    "quota2": "1.80",
     "set": 1
   },
   {
-    "orario": "18:25",
-    "giocatori": "Tomas Flicek - Lukas Soucek",
-    "quota1": "1.74",
-    "quota2": "1.98",
+    "orario": "10:55",
+    "giocatori": "Jan Vonasek - Michal Brozek",
+    "quota1": "1.96",
+    "quota2": "1.76",
     "set": 1
   },
   {
-    "orario": "19:25",
-    "giocatori": "Tomas Vorisek - Tomas Flicek",
-    "quota1": "1.84",
+    "orario": "11:25",
+    "giocatori": "David Vesecky - Jan Benak",
+    "quota1": "1.91",
+    "quota2": "1.80",
+    "set": 1
+  },
+  {
+    "orario": "11:45",
+    "giocatori": "Lukas Slavik - Radek Benes",
+    "quota1": "1.83",
     "quota2": "1.87",
     "set": 1
   },
   {
-    "orario": "19:45",
-    "giocatori": "Patrik Marsalek - Daniel Branny",
-    "quota1": "1.74",
-    "quota2": "1.98",
-    "set": 1
-  },
-  {
-    "orario": "20:05",
-    "giocatori": "Richard Vavricka - Tomas Krcil",
-    "quota1": "1.74",
-    "quota2": "1.98",
-    "set": 1
-  },
-  {
-    "orario": "20:40",
-    "giocatori": "Ivan Jemelka - Radomir Benesz",
+    "orario": "12:15",
+    "giocatori": "Bruno Mrowetz - Ales Cizek",
     "quota1": "1.73",
-    "quota2": "2.02",
+    "quota2": "2.01",
     "set": 1
   },
   {
-    "orario": "20:45",
-    "giocatori": "Patrik Marsalek - Adam Kanak",
-    "quota1": "1.82",
-    "quota2": "1.86",
+    "orario": "12:40",
+    "giocatori": "Lukas Kantor - Michal Raska",
+    "quota1": "1.91",
+    "quota2": "1.81",
     "set": 1
   },
   {
-    "orario": "21:20",
-    "giocatori": "Radek Zeman - Zdenek Dusek",
-    "quota1": "1.84",
-    "quota2": "1.88",
-    "set": 1
-  },
-  {
-    "orario": "22:10",
-    "giocatori": "Radomir Benesz - Jaroslav Neuwirth Jr",
-    "quota1": "1.73",
+    "orario": "12:45",
+    "giocatori": "Lukas Slavik - Ales Cizek",
+    "quota1": "1.72",
     "quota2": "2.00",
     "set": 1
   },
   {
-    "orario": "23:25",
-    "giocatori": "Filip Strejc - Martin Stusek",
-    "quota1": "1.82",
-    "quota2": "1.89",
+    "orario": "12:55",
+    "giocatori": "Robert Jimrich - Ondrej Fiklik",
+    "quota1": "1.87",
+    "quota2": "1.85",
+    "set": 1
+  },
+  {
+    "orario": "13:15",
+    "giocatori": "Radek Benes - Bruno Mrowetz",
+    "quota1": "1.90",
+    "quota2": "1.79",
+    "set": 1
+  },
+  {
+    "orario": "14:10",
+    "giocatori": "Michal Raska - Radek Sedlacek",
+    "quota1": "2.00",
+    "quota2": "1.72",
     "set": 1
   }
 ]
