@@ -30,8 +30,8 @@
   {
     "orario": "10:55",
     "giocatori": "Jan Vonasek - Michal Brozek",
-    "quota1": "1.91",
-    "quota2": "1.78",
+    "quota1": "1.89",
+    "quota2": "1.80",
     "set": 1
   },
   {
@@ -44,7 +44,7 @@
   {
     "orario": "11:45",
     "giocatori": "Lukas Slavik - Radek Benes",
-    "quota1": "1.91",
+    "quota1": "1.89",
     "quota2": "1.82",
     "set": 1
   },
@@ -107,7 +107,7 @@
   {
     "orario": "13:45",
     "giocatori": "Lukas Slavik - Bruno Mrowetz",
-    "quota1": "1.88",
+    "quota1": "1.90",
     "quota2": "1.81",
     "set": 1
   },
@@ -128,8 +128,8 @@
   {
     "orario": "14:50",
     "giocatori": "Vojtech Koutnik - Daniel Vojna",
-    "quota1": "1.97",
-    "quota2": "1.75",
+    "quota1": "1.99",
+    "quota2": "1.73",
     "set": 1
   },
   {
