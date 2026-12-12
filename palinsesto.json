@@ -1,23 +1,9 @@
 [
   {
-    "orario": "07:45",
-    "giocatori": "Kamil Kleprlik - Ales Cizek",
-    "quota1": "1.78",
-    "quota2": "1.93",
-    "set": 1
-  },
-  {
     "orario": "08:15",
     "giocatori": "Bruno Mrowetz - Ivan Heuman",
-    "quota1": "1.97",
+    "quota1": "1.99",
     "quota2": "1.73",
-    "set": 1
-  },
-  {
-    "orario": "09:10",
-    "giocatori": "Jan Gembala - Petr Vicherek",
-    "quota1": "1.85",
-    "quota2": "1.84",
     "set": 1
   },
   {
@@ -37,8 +23,15 @@
   {
     "orario": "09:45",
     "giocatori": "Kamil Kleprlik - Bruno Mrowetz",
-    "quota1": "1.90",
-    "quota2": "1.80",
+    "quota1": "1.88",
+    "quota2": "1.82",
+    "set": 1
+  },
+  {
+    "orario": "09:55",
+    "giocatori": "Simon Holik - Daniel Zelezny",
+    "quota1": "1.77",
+    "quota2": "1.96",
     "set": 1
   },
   {
@@ -84,24 +77,10 @@
     "set": 1
   },
   {
-    "orario": "12:45",
-    "giocatori": "Laurent Lasota - Kamil Kleprlik",
-    "quota1": "2.00",
-    "quota2": "1.73",
-    "set": 1
-  },
-  {
     "orario": "13:40",
     "giocatori": "Lukas Stempak - Lukas Krupnik Snr",
-    "quota1": "1.84",
-    "quota2": "1.84",
-    "set": 1
-  },
-  {
-    "orario": "13:45",
-    "giocatori": "Laurent Lasota - Michal Moravec",
-    "quota1": "2.00",
-    "quota2": "1.72",
+    "quota1": "1.88",
+    "quota2": "1.81",
     "set": 1
   }
 ]
