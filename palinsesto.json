@@ -1,93 +1,114 @@
 [
   {
-    "orario": "08:40",
-    "giocatori": "Jan Skvrna - Borek Moravec",
-    "quota1": "1.79",
-    "quota2": "1.93",
-    "set": 1
-  },
-  {
-    "orario": "08:55",
-    "giocatori": "Vojtech Koutnik - Zdenek Muhlhauser",
-    "quota1": "1.75",
-    "quota2": "1.95",
-    "set": 1
-  },
-  {
-    "orario": "09:25",
-    "giocatori": "Joel Mathias Hlavenka - Simon Holik",
-    "quota1": "1.90",
-    "quota2": "1.80",
-    "set": 1
-  },
-  {
-    "orario": "10:20",
-    "giocatori": "Petr Kubat - Ales Brandtl Jr",
-    "quota1": "1.88",
-    "quota2": "1.81",
-    "set": 1
-  },
-  {
-    "orario": "10:35",
-    "giocatori": "Tomas Trnka - Matej Holub",
-    "quota1": "1.77",
+    "orario": "16:05",
+    "giocatori": "Jan Vranca - Radek Hruby",
+    "quota1": "1.78",
     "quota2": "1.94",
     "set": 1
   },
   {
-    "orario": "10:50",
-    "giocatori": "Daniel Zelezny - Jachym Sebl",
-    "quota1": "1.88",
+    "orario": "16:15",
+    "giocatori": "Radek Benes - Michal Moravec",
+    "quota1": "1.91",
+    "quota2": "1.78",
+    "set": 1
+  },
+  {
+    "orario": "16:40",
+    "giocatori": "Kamil Kleprlik - Laurent Lasota",
+    "quota1": "1.80",
+    "quota2": "1.88",
+    "set": 1
+  },
+  {
+    "orario": "17:05",
+    "giocatori": "Jan Vranca - Simon Mezlik",
+    "quota1": "1.90",
     "quota2": "1.81",
     "set": 1
   },
   {
-    "orario": "11:25",
-    "giocatori": "Simon Holik - Zdenek Muhlhauser",
+    "orario": "17:10",
+    "giocatori": "Adam Kanak - Ales Cizek",
+    "quota1": "1.77",
+    "quota2": "1.95",
+    "set": 1
+  },
+  {
+    "orario": "17:15",
+    "giocatori": "Jakub Travnicek - Radek Benes",
+    "quota1": "1.92",
+    "quota2": "1.78",
+    "set": 1
+  },
+  {
+    "orario": "17:50",
+    "giocatori": "Frantisek Balcar - Zdenek Zahradka",
+    "quota1": "2.00",
+    "quota2": "1.72",
+    "set": 1
+  },
+  {
+    "orario": "18:10",
+    "giocatori": "Laurent Lasota - Adam Kanak",
     "quota1": "1.75",
     "quota2": "1.97",
     "set": 1
   },
   {
-    "orario": "12:35",
-    "giocatori": "Simon Mezlik - David Hons",
-    "quota1": "1.93",
-    "quota2": "1.78",
+    "orario": "20:20",
+    "giocatori": "Lukas Vich - Christian Kratochvil",
+    "quota1": "1.88",
+    "quota2": "1.80",
     "set": 1
   },
   {
-    "orario": "12:50",
-    "giocatori": "Zdenek Zahradka - Frantisek Balcar",
-    "quota1": "1.73",
-    "quota2": "2.00",
+    "orario": "20:50",
+    "giocatori": "Zbynek Vyskocil - Pavel Cibik",
+    "quota1": "1.82",
+    "quota2": "1.87",
     "set": 1
   },
   {
-    "orario": "13:20",
-    "giocatori": "Filip Marat - Frantisek Balcar",
-    "quota1": "1.93",
-    "quota2": "1.78",
-    "set": 1
-  },
-  {
-    "orario": "14:10",
-    "giocatori": "Dalibor Velky Jnr - Laurent Lasota",
-    "quota1": "1.76",
-    "quota2": "1.97",
-    "set": 1
-  },
-  {
-    "orario": "14:55",
-    "giocatori": "Lukas Dominik Rek - Simon Holik",
-    "quota1": "1.96",
+    "orario": "21:10",
+    "giocatori": "Daniel Vitasek - Antonin Baros",
+    "quota1": "1.98",
     "quota2": "1.75",
     "set": 1
   },
   {
-    "orario": "15:25",
-    "giocatori": "Joel Mathias Hlavenka - Daniel Zelezny",
-    "quota1": "1.89",
-    "quota2": "1.80",
+    "orario": "21:15",
+    "giocatori": "Tomas Fojtik - Ales Cizek",
+    "quota1": "1.88",
+    "quota2": "1.81",
+    "set": 1
+  },
+  {
+    "orario": "21:20",
+    "giocatori": "Lukas Vich - Pavel Cibik",
+    "quota1": "1.73",
+    "quota2": "1.98",
+    "set": 1
+  },
+  {
+    "orario": "22:10",
+    "giocatori": "Jakub Travnicek - Daniel Vitasek",
+    "quota1": "1.97",
+    "quota2": "1.73",
+    "set": 1
+  },
+  {
+    "orario": "22:15",
+    "giocatori": "Adam Kanak - Tomas Fojtik",
+    "quota1": "1.88",
+    "quota2": "1.81",
+    "set": 1
+  },
+  {
+    "orario": "22:20",
+    "giocatori": "Lukas Vich - Zbynek Vyskocil",
+    "quota1": "1.79",
+    "quota2": "1.90",
     "set": 1
   }
 ]
