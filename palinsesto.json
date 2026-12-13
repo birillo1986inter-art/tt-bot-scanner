@@ -3,7 +3,14 @@
     "orario": "08:40",
     "giocatori": "Jan Skvrna - Borek Moravec",
     "quota1": "1.79",
-    "quota2": "1.93",
+    "quota2": "1.91",
+    "set": 1
+  },
+  {
+    "orario": "08:55",
+    "giocatori": "Vojtech Koutnik - Zdenek Muhlhauser",
+    "quota1": "1.73",
+    "quota2": "1.99",
     "set": 1
   },
   {
@@ -14,24 +21,17 @@
     "set": 1
   },
   {
-    "orario": "10:15",
-    "giocatori": "Lukas Krupnik Jnr - Tadeas Slivka",
-    "quota1": "1.79",
-    "quota2": "1.91",
-    "set": 1
-  },
-  {
     "orario": "10:20",
     "giocatori": "Petr Kubat - Ales Brandtl Jr",
-    "quota1": "1.90",
-    "quota2": "1.79",
+    "quota1": "1.88",
+    "quota2": "1.81",
     "set": 1
   },
   {
     "orario": "10:35",
     "giocatori": "Tomas Trnka - Matej Holub",
     "quota1": "1.77",
-    "quota2": "1.97",
+    "quota2": "1.96",
     "set": 1
   },
   {
@@ -49,24 +49,10 @@
     "set": 1
   },
   {
-    "orario": "12:05",
-    "giocatori": "Tomas Motacek - Vlastimil Kaisler",
-    "quota1": "1.81",
-    "quota2": "1.88",
-    "set": 1
-  },
-  {
-    "orario": "12:15",
-    "giocatori": "Lukas Krupnik Jnr - Tadeas Slivka",
-    "quota1": "1.86",
-    "quota2": "1.82",
-    "set": 1
-  },
-  {
     "orario": "12:35",
     "giocatori": "Simon Mezlik - David Hons",
-    "quota1": "1.89",
-    "quota2": "1.80",
+    "quota1": "1.93",
+    "quota2": "1.78",
     "set": 1
   },
   {
@@ -77,52 +63,24 @@
     "set": 1
   },
   {
-    "orario": "12:55",
-    "giocatori": "Lukas Dominik Rek - Daniel Zelezny",
-    "quota1": "2.00",
-    "quota2": "1.72",
-    "set": 1
-  },
-  {
-    "orario": "13:05",
-    "giocatori": "Tomas Motacek - David Hons",
-    "quota1": "2.00",
-    "quota2": "1.72",
-    "set": 1
-  },
-  {
     "orario": "13:20",
     "giocatori": "Filip Marat - Frantisek Balcar",
-    "quota1": "1.90",
-    "quota2": "1.80",
-    "set": 1
-  },
-  {
-    "orario": "13:35",
-    "giocatori": "Vlastimil Kaisler - Simon Mezlik",
-    "quota1": "2.00",
-    "quota2": "1.72",
-    "set": 1
-  },
-  {
-    "orario": "13:50",
-    "giocatori": "Adam Kral - Zdenek Zahradka",
-    "quota1": "2.00",
-    "quota2": "1.72",
+    "quota1": "1.93",
+    "quota2": "1.78",
     "set": 1
   },
   {
     "orario": "14:10",
     "giocatori": "Dalibor Velky Jnr - Laurent Lasota",
-    "quota1": "1.80",
-    "quota2": "1.90",
+    "quota1": "1.76",
+    "quota2": "1.97",
     "set": 1
   },
   {
     "orario": "14:55",
     "giocatori": "Lukas Dominik Rek - Simon Holik",
-    "quota1": "2.00",
-    "quota2": "1.72",
+    "quota1": "1.96",
+    "quota2": "1.75",
     "set": 1
   },
   {
