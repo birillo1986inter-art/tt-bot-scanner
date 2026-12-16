@@ -1,9 +1,30 @@
 [
   {
+    "orario": "08:00",
+    "giocatori": "Szymon Radlo - Jan Masternak",
+    "quota1": "1.76",
+    "quota2": "1.87",
+    "set": 1
+  },
+  {
+    "orario": "08:30",
+    "giocatori": "Sylwester Wloszek - Mateusz Burkacki",
+    "quota1": "1.85",
+    "quota2": "1.82",
+    "set": 1
+  },
+  {
     "orario": "08:45",
     "giocatori": "Tomas Krenek - Anton Veliiev",
-    "quota1": "1.80",
-    "quota2": "1.90",
+    "quota1": "1.86",
+    "quota2": "1.82",
+    "set": 1
+  },
+  {
+    "orario": "10:00",
+    "giocatori": "Sylwester Wloszek - Jan Masternak",
+    "quota1": "1.74",
+    "quota2": "1.94",
     "set": 1
   },
   {
