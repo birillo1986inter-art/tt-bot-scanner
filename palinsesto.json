@@ -1,68 +1,5 @@
 [
   {
-    "orario": "16:05",
-    "giocatori": "Frantisek Dvorak - Simon Holik",
-    "quota1": "1.98",
-    "quota2": "1.74",
-    "set": 1
-  },
-  {
-    "orario": "17:40",
-    "giocatori": "Tomas Molin - Radek Sedlacek",
-    "quota1": "1.83",
-    "quota2": "1.88",
-    "set": 1
-  },
-  {
-    "orario": "18:20",
-    "giocatori": "Josef Vintr - Ales Brandtl Jr",
-    "quota1": "1.83",
-    "quota2": "1.85",
-    "set": 1
-  },
-  {
-    "orario": "18:25",
-    "giocatori": "Ondrej Fiklik - Miroslav Sochor",
-    "quota1": "1.80",
-    "quota2": "1.89",
-    "set": 1
-  },
-  {
-    "orario": "18:35",
-    "giocatori": "Martin Chmelicek - Jakub Horky",
-    "quota1": "1.75",
-    "quota2": "2.02",
-    "set": 1
-  },
-  {
-    "orario": "18:55",
-    "giocatori": "Robert Jimrich - Miroslav Sochor",
-    "quota1": "1.88",
-    "quota2": "1.82",
-    "set": 1
-  },
-  {
-    "orario": "19:25",
-    "giocatori": "Martin Sulc - Ondrej Fiklik",
-    "quota1": "1.78",
-    "quota2": "1.90",
-    "set": 1
-  },
-  {
-    "orario": "19:40",
-    "giocatori": "Kamil Przeczek - Karel Zeman",
-    "quota1": "1.73",
-    "quota2": "1.97",
-    "set": 1
-  },
-  {
-    "orario": "20:05",
-    "giocatori": "Jan Vidourek - David Hons",
-    "quota1": "1.86",
-    "quota2": "1.84",
-    "set": 1
-  },
-  {
     "orario": "20:40",
     "giocatori": "Kamil Przeczek - Tomas Ogrocki",
     "quota1": "1.75",
@@ -77,6 +14,13 @@
     "set": 1
   },
   {
+    "orario": "20:50",
+    "giocatori": "Vojtech Koutnik - Jaroslav Dohnal",
+    "quota1": "1.93",
+    "quota2": "1.77",
+    "set": 1
+  },
+  {
     "orario": "20:55",
     "giocatori": "Martin Stusek - Filip Strejc",
     "quota1": "1.84",
@@ -85,16 +29,30 @@
   },
   {
     "orario": "21:35",
+    "giocatori": "Kamil Kos - Patryk Kiejda",
+    "quota1": "1.98",
+    "quota2": "1.72",
+    "set": 1
+  },
+  {
+    "orario": "21:35",
     "giocatori": "David Hons - Martin Chmelicek",
-    "quota1": "1.85",
-    "quota2": "1.85",
+    "quota1": "1.81",
+    "quota2": "1.87",
     "set": 1
   },
   {
     "orario": "21:45",
     "giocatori": "Rene Kowal - David Sarganek",
     "quota1": "2.00",
-    "quota2": "1.73",
+    "quota2": "1.71",
+    "set": 1
+  },
+  {
+    "orario": "22:05",
+    "giocatori": "Jan Vidourek - Martin Chmelicek",
+    "quota1": "1.82",
+    "quota2": "1.88",
     "set": 1
   },
   {
@@ -105,10 +63,17 @@
     "set": 1
   },
   {
+    "orario": "22:30",
+    "giocatori": "Krzysztof Zapala - Damian Bucko",
+    "quota1": "1.92",
+    "quota2": "1.76",
+    "set": 1
+  },
+  {
     "orario": "22:55",
     "giocatori": "Martin Stusek - Tomas Vorisek",
     "quota1": "1.80",
-    "quota2": "1.91",
+    "quota2": "1.89",
     "set": 1
   }
 ]
