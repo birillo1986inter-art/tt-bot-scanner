@@ -1,9 +1,9 @@
 [
   {
-    "orario": "15:40",
-    "giocatori": "Tomas Molin - Vojtech Konvicka",
-    "quota1": "1.85",
-    "quota2": "1.85",
+    "orario": "16:05",
+    "giocatori": "Frantisek Dvorak - Simon Holik",
+    "quota1": "1.98",
+    "quota2": "1.74",
     "set": 1
   },
   {
@@ -30,8 +30,8 @@
   {
     "orario": "18:35",
     "giocatori": "Martin Chmelicek - Jakub Horky",
-    "quota1": "1.77",
-    "quota2": "1.98",
+    "quota1": "1.75",
+    "quota2": "2.02",
     "set": 1
   },
   {
@@ -58,8 +58,8 @@
   {
     "orario": "20:05",
     "giocatori": "Jan Vidourek - David Hons",
-    "quota1": "1.84",
-    "quota2": "1.86",
+    "quota1": "1.86",
+    "quota2": "1.84",
     "set": 1
   },
   {
