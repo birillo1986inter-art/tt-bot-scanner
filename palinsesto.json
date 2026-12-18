@@ -1,30 +1,9 @@
 [
   {
-    "orario": "15:10",
-    "giocatori": "Jaroslav Neuwirth Jr - Michal Hudecek",
-    "quota1": "1.87",
-    "quota2": "1.80",
-    "set": 1
-  },
-  {
-    "orario": "15:25",
-    "giocatori": "Vaclav Hejda Jr - Ondrej Fiklik",
-    "quota1": "1.91",
-    "quota2": "1.80",
-    "set": 1
-  },
-  {
-    "orario": "16:35",
-    "giocatori": "Jan Rambousek - Ondrej Polak",
-    "quota1": "1.77",
-    "quota2": "1.94",
-    "set": 1
-  },
-  {
-    "orario": "17:05",
-    "giocatori": "Dominik Lengal - Ondrej Polak",
-    "quota1": "1.81",
-    "quota2": "1.90",
+    "orario": "17:10",
+    "giocatori": "Patrik Jokiel - Patrik Sturma",
+    "quota1": "1.99",
+    "quota2": "1.75",
     "set": 1
   },
   {
@@ -32,6 +11,13 @@
     "giocatori": "Jakub Dvorak - Adam Kral",
     "quota1": "1.80",
     "quota2": "1.90",
+    "set": 1
+  },
+  {
+    "orario": "17:40",
+    "giocatori": "Jakub Volny - Patrik Sturma",
+    "quota1": "1.98",
+    "quota2": "1.76",
     "set": 1
   },
   {
@@ -56,17 +42,24 @@
     "set": 1
   },
   {
+    "orario": "18:35",
+    "giocatori": "Ondrej Polak - Tomas Trnka",
+    "quota1": "1.82",
+    "quota2": "1.90",
+    "set": 1
+  },
+  {
     "orario": "20:10",
     "giocatori": "Jaroslav Baca - Jan Skvrna",
-    "quota1": "1.82",
-    "quota2": "1.88",
+    "quota1": "1.80",
+    "quota2": "1.90",
     "set": 1
   },
   {
     "orario": "20:15",
     "giocatori": "Tomas Fojtik - Ales Cizek",
     "quota1": "1.75",
-    "quota2": "1.98",
+    "quota2": "1.96",
     "set": 1
   },
   {
@@ -93,8 +86,8 @@
   {
     "orario": "22:10",
     "giocatori": "Jan Skvrna - Jan Krupnik",
-    "quota1": "1.77",
-    "quota2": "1.94",
+    "quota1": "1.79",
+    "quota2": "1.92",
     "set": 1
   },
   {
