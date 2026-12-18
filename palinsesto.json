@@ -1,93 +1,58 @@
 [
   {
-    "orario": "17:10",
-    "giocatori": "Patrik Jokiel - Patrik Sturma",
-    "quota1": "1.99",
-    "quota2": "1.75",
-    "set": 1
-  },
-  {
-    "orario": "17:25",
-    "giocatori": "Jakub Dvorak - Adam Kral",
-    "quota1": "1.80",
-    "quota2": "1.90",
-    "set": 1
-  },
-  {
-    "orario": "17:40",
-    "giocatori": "Jakub Volny - Patrik Sturma",
-    "quota1": "1.98",
-    "quota2": "1.76",
-    "set": 1
-  },
-  {
-    "orario": "17:45",
-    "giocatori": "Bruno Mrowetz - Frantisek Chaloupka",
-    "quota1": "1.89",
-    "quota2": "1.80",
-    "set": 1
-  },
-  {
-    "orario": "17:50",
-    "giocatori": "Petr Kubat - Daniel Zelezny",
-    "quota1": "1.96",
-    "quota2": "1.76",
-    "set": 1
-  },
-  {
-    "orario": "18:25",
+    "orario": "20:25",
     "giocatori": "Zdenek Zahradka - Jakub Dvorak",
-    "quota1": "1.94",
-    "quota2": "1.77",
+    "quota1": "1.81",
+    "quota2": "1.91",
     "set": 1
   },
   {
-    "orario": "18:35",
-    "giocatori": "Ondrej Polak - Tomas Trnka",
-    "quota1": "1.82",
-    "quota2": "1.90",
+    "orario": "20:40",
+    "giocatori": "Antonin Baros - Jan Skvrna",
+    "quota1": "1.92",
+    "quota2": "1.79",
     "set": 1
   },
   {
-    "orario": "20:10",
-    "giocatori": "Jaroslav Baca - Jan Skvrna",
-    "quota1": "1.80",
-    "quota2": "1.90",
+    "orario": "20:45",
+    "giocatori": "Jakub Travnicek - Ales Cizek",
+    "quota1": "1.71",
+    "quota2": "2.01",
     "set": 1
   },
   {
-    "orario": "20:15",
-    "giocatori": "Tomas Fojtik - Ales Cizek",
-    "quota1": "1.75",
-    "quota2": "1.96",
-    "set": 1
-  },
-  {
-    "orario": "20:20",
-    "giocatori": "Tomas Vorisek - Martin Stusek",
-    "quota1": "1.97",
-    "quota2": "1.74",
+    "orario": "21:15",
+    "giocatori": "Patrik Marsalek - Tomas Fojtik",
+    "quota1": "1.72",
+    "quota2": "2.01",
     "set": 1
   },
   {
     "orario": "21:20",
     "giocatori": "Tomas Vorisek - Filip Strejc",
-    "quota1": "2.01",
-    "quota2": "1.73",
+    "quota1": "1.97",
+    "quota2": "1.76",
+    "set": 1
+  },
+  {
+    "orario": "21:30",
+    "giocatori": "Damian Bucko - Karol Guzy",
+    "quota1": "1.90",
+    "quota2": "1.81",
     "set": 1
   },
   {
     "orario": "21:45",
     "giocatori": "Jakub Travnicek - Tomas Fojtik",
-    "quota1": "1.76",
-    "quota2": "1.95",
+    "quota1": "1.75",
+    "quota2": "1.96",
     "set": 1
   },
   {
     "orario": "22:10",
     "giocatori": "Jan Skvrna - Jan Krupnik",
-    "quota1": "1.79",
-    "quota2": "1.92",
+    "quota1": "1.71",
+    "quota2": "2.01",
     "set": 1
   },
   {
@@ -95,6 +60,13 @@
     "giocatori": "Filip Strejc - Martin Stusek",
     "quota1": "1.74",
     "quota2": "1.98",
+    "set": 1
+  },
+  {
+    "orario": "22:55",
+    "giocatori": "Ondrej Kadavy - David Bochnak",
+    "quota1": "1.74",
+    "quota2": "1.99",
     "set": 1
   }
 ]
