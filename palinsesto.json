@@ -1,72 +1,114 @@
 [
   {
-    "orario": "20:25",
-    "giocatori": "Zdenek Zahradka - Jakub Dvorak",
-    "quota1": "1.81",
-    "quota2": "1.91",
-    "set": 1
-  },
-  {
-    "orario": "20:40",
-    "giocatori": "Antonin Baros - Jan Skvrna",
+    "orario": "09:10",
+    "giocatori": "Petr Vicherek - David Sarganek",
     "quota1": "1.92",
     "quota2": "1.79",
     "set": 1
   },
   {
-    "orario": "20:45",
-    "giocatori": "Jakub Travnicek - Ales Cizek",
-    "quota1": "1.71",
-    "quota2": "2.01",
+    "orario": "09:25",
+    "giocatori": "Martin Stusek - Tomas Vorisek",
+    "quota1": "1.83",
+    "quota2": "1.84",
     "set": 1
   },
   {
-    "orario": "21:15",
-    "giocatori": "Patrik Marsalek - Tomas Fojtik",
+    "orario": "09:40",
+    "giocatori": "Rene Kowal - David Sarganek",
     "quota1": "1.72",
     "quota2": "2.01",
     "set": 1
   },
   {
-    "orario": "21:20",
-    "giocatori": "Tomas Vorisek - Filip Strejc",
-    "quota1": "1.97",
-    "quota2": "1.76",
-    "set": 1
-  },
-  {
-    "orario": "21:30",
-    "giocatori": "Damian Bucko - Karol Guzy",
-    "quota1": "1.90",
-    "quota2": "1.81",
-    "set": 1
-  },
-  {
-    "orario": "21:45",
-    "giocatori": "Jakub Travnicek - Tomas Fojtik",
+    "orario": "09:45",
+    "giocatori": "Anton Veliiev - Jan Gembala",
     "quota1": "1.75",
-    "quota2": "1.96",
-    "set": 1
-  },
-  {
-    "orario": "22:10",
-    "giocatori": "Jan Skvrna - Jan Krupnik",
-    "quota1": "1.71",
-    "quota2": "2.01",
-    "set": 1
-  },
-  {
-    "orario": "22:50",
-    "giocatori": "Filip Strejc - Martin Stusek",
-    "quota1": "1.74",
     "quota2": "1.98",
     "set": 1
   },
   {
-    "orario": "22:55",
-    "giocatori": "Ondrej Kadavy - David Bochnak",
-    "quota1": "1.74",
-    "quota2": "1.99",
+    "orario": "10:15",
+    "giocatori": "Jiri Skalicky - Michal Macurak",
+    "quota1": "1.77",
+    "quota2": "1.93",
+    "set": 1
+  },
+  {
+    "orario": "10:35",
+    "giocatori": "Oldrich Stehlik - Martin Mastera",
+    "quota1": "1.89",
+    "quota2": "1.82",
+    "set": 1
+  },
+  {
+    "orario": "10:50",
+    "giocatori": "Ondrej Fiklik - Miroslav Sochor",
+    "quota1": "1.84",
+    "quota2": "1.86",
+    "set": 1
+  },
+  {
+    "orario": "11:25",
+    "giocatori": "Tomas Vorisek - Filip Strejc",
+    "quota1": "1.80",
+    "quota2": "1.90",
+    "set": 1
+  },
+  {
+    "orario": "12:05",
+    "giocatori": "Dominik Lengal - Ondrej Polak",
+    "quota1": "1.89",
+    "quota2": "1.83",
+    "set": 1
+  },
+  {
+    "orario": "12:20",
+    "giocatori": "Jan Benak - Pavel Benes",
+    "quota1": "1.85",
+    "quota2": "1.86",
+    "set": 1
+  },
+  {
+    "orario": "12:35",
+    "giocatori": "Oldrich Stehlik - Martin Mastera",
+    "quota1": "1.80",
+    "quota2": "1.90",
+    "set": 1
+  },
+  {
+    "orario": "13:45",
+    "giocatori": "Dalibor Velky Jnr - Anton Veliiev",
+    "quota1": "2.01",
+    "quota2": "1.74",
+    "set": 1
+  },
+  {
+    "orario": "13:55",
+    "giocatori": "Jaroslav Dohnal - Daniel Zelezny",
+    "quota1": "1.75",
+    "quota2": "1.97",
+    "set": 1
+  },
+  {
+    "orario": "14:15",
+    "giocatori": "Michal Macurak - Daniel Vitasek",
+    "quota1": "1.80",
+    "quota2": "1.90",
+    "set": 1
+  },
+  {
+    "orario": "14:50",
+    "giocatori": "David Vesecky - Pavel Benes",
+    "quota1": "1.86",
+    "quota2": "1.84",
+    "set": 1
+  },
+  {
+    "orario": "15:25",
+    "giocatori": "Daniel Zelezny - Lukas Dominik Rek",
+    "quota1": "2.01",
+    "quota2": "1.74",
     "set": 1
   }
 ]
