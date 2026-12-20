@@ -1,57 +1,15 @@
 [
   {
-    "orario": "16:15",
-    "giocatori": "Laurent Lasota - Michal Macurak",
-    "quota1": "1.93",
-    "quota2": "1.78",
-    "set": 1
-  },
-  {
-    "orario": "17:25",
-    "giocatori": "Dominik Pasek - Daniel Vojna",
-    "quota1": "1.97",
-    "quota2": "1.76",
-    "set": 1
-  },
-  {
-    "orario": "17:45",
-    "giocatori": "Adam Kanak - Laurent Lasota",
-    "quota1": "1.85",
-    "quota2": "1.83",
-    "set": 1
-  },
-  {
-    "orario": "17:50",
-    "giocatori": "Jan Kocab - Marek Kulisek",
-    "quota1": "1.78",
-    "quota2": "1.93",
-    "set": 1
-  },
-  {
-    "orario": "17:55",
-    "giocatori": "Zdenek Muhlhauser - Daniel Vojna",
-    "quota1": "1.90",
-    "quota2": "1.80",
-    "set": 1
-  },
-  {
-    "orario": "18:25",
-    "giocatori": "Filip Marat - Dominik Pasek",
+    "orario": "20:00",
+    "giocatori": "Michal Prochazka - Jan Benak",
     "quota1": "1.92",
-    "quota2": "1.80",
-    "set": 1
-  },
-  {
-    "orario": "19:25",
-    "giocatori": "Daniel Vojna - Filip Marat",
-    "quota1": "1.91",
-    "quota2": "1.78",
+    "quota2": "1.79",
     "set": 1
   },
   {
     "orario": "20:10",
     "giocatori": "Adam Kanak - Tomas Molin",
-    "quota1": "1.78",
+    "quota1": "1.79",
     "quota2": "1.93",
     "set": 1
   },
@@ -63,31 +21,17 @@
     "set": 1
   },
   {
-    "orario": "21:05",
-    "giocatori": "Martin Chmelicek - Simon Mezlik",
-    "quota1": "1.77",
-    "quota2": "1.93",
-    "set": 1
-  },
-  {
     "orario": "21:25",
     "giocatori": "Ondrej Kadavy - Tomas Vorisek",
-    "quota1": "1.90",
-    "quota2": "1.81",
+    "quota1": "1.94",
+    "quota2": "1.79",
     "set": 1
   },
   {
     "orario": "21:40",
     "giocatori": "Ivan Heuman - Adam Kanak",
-    "quota1": "1.73",
-    "quota2": "1.99",
-    "set": 1
-  },
-  {
-    "orario": "21:45",
-    "giocatori": "Jan Oleksik - Jaroslav Neuwirth Jr",
-    "quota1": "2.01",
-    "quota2": "1.71",
+    "quota1": "1.83",
+    "quota2": "1.89",
     "set": 1
   },
   {
