@@ -1,114 +1,128 @@
 [
   {
-    "orario": "09:05",
-    "giocatori": "Arkadiusz Wiekiera - Kamil Pasek",
-    "quota1": "1.97",
-    "quota2": "1.74",
-    "set": 1
-  },
-  {
-    "orario": "09:25",
-    "giocatori": "Jakub Dvorak - Zdenek Zahradka",
-    "quota1": "1.87",
-    "quota2": "1.82",
-    "set": 1
-  },
-  {
-    "orario": "09:50",
-    "giocatori": "Pavel Cibik - Zdenek Dusek",
-    "quota1": "1.97",
-    "quota2": "1.74",
-    "set": 1
-  },
-  {
-    "orario": "10:15",
-    "giocatori": "Tomas Fojtik - Michal Raska",
-    "quota1": "1.83",
-    "quota2": "1.87",
-    "set": 1
-  },
-  {
-    "orario": "10:20",
-    "giocatori": "Radek Zeman - Zdenek Dusek",
-    "quota1": "1.77",
-    "quota2": "1.96",
-    "set": 1
-  },
-  {
-    "orario": "11:40",
-    "giocatori": "Jan Krupnik - Radek Benes",
-    "quota1": "1.74",
-    "quota2": "2.00",
-    "set": 1
-  },
-  {
-    "orario": "12:40",
-    "giocatori": "Jan Krupnik - Dominik Pawlik",
-    "quota1": "1.73",
-    "quota2": "1.98",
-    "set": 1
-  },
-  {
-    "orario": "12:50",
-    "giocatori": "Jaroslav Dohnal - Dominik Pasek",
-    "quota1": "1.88",
-    "quota2": "1.81",
-    "set": 1
-  },
-  {
-    "orario": "13:10",
-    "giocatori": "Radek Benes - Daniel Vitasek",
-    "quota1": "1.76",
-    "quota2": "1.95",
-    "set": 1
-  },
-  {
-    "orario": "13:20",
-    "giocatori": "Joel Mathias Hlavenka - Dominik Pasek",
-    "quota1": "1.81",
-    "quota2": "1.87",
-    "set": 1
-  },
-  {
-    "orario": "13:40",
-    "giocatori": "Jan Krupnik - Daniel Vitasek",
-    "quota1": "1.82",
-    "quota2": "1.88",
-    "set": 1
-  },
-  {
-    "orario": "14:05",
-    "giocatori": "Radek Fnukal - Jan Lovl",
-    "quota1": "1.74",
-    "quota2": "1.97",
-    "set": 1
-  },
-  {
-    "orario": "14:10",
-    "giocatori": "Dominik Pawlik - Radek Benes",
-    "quota1": "1.78",
-    "quota2": "1.91",
-    "set": 1
-  },
-  {
-    "orario": "14:15",
-    "giocatori": "Filip Mandrysz - Lukas Krupnik Snr",
-    "quota1": "1.82",
-    "quota2": "1.90",
-    "set": 1
-  },
-  {
-    "orario": "14:20",
-    "giocatori": "Joel Mathias Hlavenka - Jaroslav Dohnal",
-    "quota1": "1.83",
-    "quota2": "1.84",
-    "set": 1
-  },
-  {
     "orario": "14:50",
     "giocatori": "Dominik Pasek - Daniel Vojna",
     "quota1": "1.88",
     "quota2": "1.83",
+    "set": 1
+  },
+  {
+    "orario": "15:45",
+    "giocatori": "Adam Kanak - Tomas Molin",
+    "quota1": "1.74",
+    "quota2": "1.98",
+    "set": 1
+  },
+  {
+    "orario": "16:15",
+    "giocatori": "Laurent Lasota - Michal Macurak",
+    "quota1": "1.91",
+    "quota2": "1.81",
+    "set": 1
+  },
+  {
+    "orario": "16:20",
+    "giocatori": "Jan Benak - Jan Kocab",
+    "quota1": "1.98",
+    "quota2": "1.74",
+    "set": 1
+  },
+  {
+    "orario": "17:25",
+    "giocatori": "Dominik Pasek - Daniel Vojna",
+    "quota1": "1.95",
+    "quota2": "1.77",
+    "set": 1
+  },
+  {
+    "orario": "17:45",
+    "giocatori": "Adam Kanak - Laurent Lasota",
+    "quota1": "1.85",
+    "quota2": "1.83",
+    "set": 1
+  },
+  {
+    "orario": "17:50",
+    "giocatori": "Jan Kocab - Marek Kulisek",
+    "quota1": "1.87",
+    "quota2": "1.84",
+    "set": 1
+  },
+  {
+    "orario": "17:55",
+    "giocatori": "Zdenek Muhlhauser - Daniel Vojna",
+    "quota1": "1.92",
+    "quota2": "1.78",
+    "set": 1
+  },
+  {
+    "orario": "18:05",
+    "giocatori": "Richard Vavricka - Jakub Horky",
+    "quota1": "1.73",
+    "quota2": "2.00",
+    "set": 1
+  },
+  {
+    "orario": "18:25",
+    "giocatori": "Filip Marat - Dominik Pasek",
+    "quota1": "1.92",
+    "quota2": "1.78",
+    "set": 1
+  },
+  {
+    "orario": "19:25",
+    "giocatori": "Daniel Vojna - Filip Marat",
+    "quota1": "1.90",
+    "quota2": "1.81",
+    "set": 1
+  },
+  {
+    "orario": "20:10",
+    "giocatori": "Adam Kanak - Tomas Molin",
+    "quota1": "1.78",
+    "quota2": "1.93",
+    "set": 1
+  },
+  {
+    "orario": "20:40",
+    "giocatori": "Ivan Heuman - Tomas Molin",
+    "quota1": "1.80",
+    "quota2": "1.89",
+    "set": 1
+  },
+  {
+    "orario": "21:25",
+    "giocatori": "Ondrej Kadavy - Tomas Vorisek",
+    "quota1": "1.86",
+    "quota2": "1.83",
+    "set": 1
+  },
+  {
+    "orario": "21:40",
+    "giocatori": "Ivan Heuman - Adam Kanak",
+    "quota1": "1.73",
+    "quota2": "1.99",
+    "set": 1
+  },
+  {
+    "orario": "21:45",
+    "giocatori": "Jan Oleksik - Jaroslav Neuwirth Jr",
+    "quota1": "2.01",
+    "quota2": "1.71",
+    "set": 1
+  },
+  {
+    "orario": "22:05",
+    "giocatori": "Martin Chmelicek - Jakub Horky",
+    "quota1": "1.91",
+    "quota2": "1.79",
+    "set": 1
+  },
+  {
+    "orario": "22:15",
+    "giocatori": "Radomir Benesz - Jindrich Mayrhofer",
+    "quota1": "1.84",
+    "quota2": "1.84",
     "set": 1
   }
 ]
