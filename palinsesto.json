@@ -1,107 +1,135 @@
 [
   {
-    "orario": "08:40",
-    "giocatori": "Petr Chlad - Filip Mandrysz",
-    "quota1": "1.81",
-    "quota2": "1.89",
-    "set": 1
-  },
-  {
-    "orario": "08:55",
-    "giocatori": "Simon Holik - Joel Mathias Hlavenka",
-    "quota1": "1.86",
-    "quota2": "1.85",
-    "set": 1
-  },
-  {
-    "orario": "10:30",
-    "giocatori": "Mateusz Galus - Dawid Stapor",
-    "quota1": "1.76",
-    "quota2": "1.96",
-    "set": 1
-  },
-  {
-    "orario": "10:55",
-    "giocatori": "Simon Holik - Zdenek Muhlhauser",
-    "quota1": "1.81",
-    "quota2": "1.89",
-    "set": 1
-  },
-  {
-    "orario": "12:20",
-    "giocatori": "Tomas Cerveny Jr - Tomas Rein",
-    "quota1": "1.76",
-    "quota2": "1.93",
-    "set": 1
-  },
-  {
-    "orario": "12:45",
-    "giocatori": "Oldrich Vaclahovsky - Filip Mandrysz",
-    "quota1": "1.80",
-    "quota2": "1.91",
-    "set": 1
-  },
-  {
-    "orario": "12:50",
-    "giocatori": "Lukas Vich - Ales Brandtl Jr",
-    "quota1": "1.81",
-    "quota2": "1.90",
-    "set": 1
-  },
-  {
-    "orario": "13:15",
-    "giocatori": "Richard Jancak - Petr Chlad",
-    "quota1": "1.78",
-    "quota2": "1.93",
-    "set": 1
-  },
-  {
-    "orario": "13:20",
-    "giocatori": "Tomas Cerveny Jr - Ales Brandtl Jr",
+    "orario": "16:15",
+    "giocatori": "Petr Vicherek - Rene Kowal",
     "quota1": "1.84",
+    "quota2": "1.86",
+    "set": 1
+  },
+  {
+    "orario": "16:35",
+    "giocatori": "Jan Rambousek - Jan Muska",
+    "quota1": "1.74",
+    "quota2": "1.97",
+    "set": 1
+  },
+  {
+    "orario": "16:50",
+    "giocatori": "Robert Jimrich - Ondrej Fiklik",
+    "quota1": "1.87",
     "quota2": "1.84",
     "set": 1
   },
   {
-    "orario": "13:25",
-    "giocatori": "Jachym Zacharda - David Vesecky",
-    "quota1": "1.90",
-    "quota2": "1.80",
+    "orario": "17:15",
+    "giocatori": "Filip Sikora - Petr Vicherek",
+    "quota1": "1.81",
+    "quota2": "1.89",
     "set": 1
   },
   {
-    "orario": "13:40",
-    "giocatori": "Radek Sedlacek - Jan Krupnik",
-    "quota1": "1.88",
-    "quota2": "1.82",
+    "orario": "17:35",
+    "giocatori": "Jakub Ruzicka - Jan Rambousek",
+    "quota1": "2.00",
+    "quota2": "1.72",
     "set": 1
   },
   {
-    "orario": "13:45",
-    "giocatori": "Oldrich Vaclahovsky - Petr Chlad",
+    "orario": "17:35",
+    "giocatori": "Blazej Gola - Damian Bucko",
+    "quota1": "1.97",
+    "quota2": "1.75",
+    "set": 1
+  },
+  {
+    "orario": "18:05",
+    "giocatori": "Karol Guzy - Damian Bucko",
+    "quota1": "1.83",
+    "quota2": "1.86",
+    "set": 1
+  },
+  {
+    "orario": "18:10",
+    "giocatori": "Radek Sedlacek - Matej Srubar",
+    "quota1": "1.96",
+    "quota2": "1.76",
+    "set": 1
+  },
+  {
+    "orario": "18:15",
+    "giocatori": "Rene Kowal - Filip Sikora",
+    "quota1": "1.73",
+    "quota2": "2.00",
+    "set": 1
+  },
+  {
+    "orario": "18:35",
+    "giocatori": "Jan Muska - Jakub Ruzicka",
     "quota1": "1.76",
     "quota2": "1.95",
     "set": 1
   },
   {
-    "orario": "14:05",
-    "giocatori": "Tomas Trnka - Martin Mastera",
-    "quota1": "1.80",
-    "quota2": "1.90",
+    "orario": "18:55",
+    "giocatori": "Ondrej Kadavy - Filip Strejc",
+    "quota1": "1.77",
+    "quota2": "1.94",
     "set": 1
   },
   {
-    "orario": "14:50",
-    "giocatori": "Ales Brandtl Jr - Tomas Rein",
+    "orario": "20:10",
+    "giocatori": "Ivan Jemelka - Radomir Benesz",
+    "quota1": "1.86",
+    "quota2": "1.84",
+    "set": 1
+  },
+  {
+    "orario": "20:20",
+    "giocatori": "Tomas Krejci - Zbynek Vyskocil",
+    "quota1": "1.89",
+    "quota2": "1.83",
+    "set": 1
+  },
+  {
+    "orario": "20:45",
+    "giocatori": "Tomas Ogrocki - Karel Zeman",
+    "quota1": "1.99",
+    "quota2": "1.73",
+    "set": 1
+  },
+  {
+    "orario": "21:10",
+    "giocatori": "Jonas Bartolomej - Ivan Jemelka",
+    "quota1": "1.86",
+    "quota2": "1.82",
+    "set": 1
+  },
+  {
+    "orario": "21:15",
+    "giocatori": "Peter Chvojka - Jiri Vanous",
+    "quota1": "1.94",
+    "quota2": "1.79",
+    "set": 1
+  },
+  {
+    "orario": "21:40",
+    "giocatori": "Miroslav Dolezal - Ivan Jemelka",
     "quota1": "1.82",
-    "quota2": "1.88",
+    "quota2": "1.87",
     "set": 1
   },
   {
-    "orario": "14:55",
-    "giocatori": "Martin Cerny - Jachym Zacharda",
-    "quota1": "1.91",
-    "quota2": "1.80",
+    "orario": "22:05",
+    "giocatori": "Ladislav Vosyka - Tomas Krcil",
+    "quota1": "1.85",
+    "quota2": "1.85",
+    "set": 1
+  },
+  {
+    "orario": "23:25",
+    "giocatori": "Filip Strejc - Martin Stusek",
+    "quota1": "1.84",
+    "quota2": "1.85",
     "set": 1
   }
 ]
