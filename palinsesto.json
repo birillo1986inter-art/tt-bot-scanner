@@ -1,114 +1,65 @@
 [
   {
-    "orario": "18:05",
-    "giocatori": "Karol Guzy - Damian Bucko",
-    "quota1": "1.83",
-    "quota2": "1.84",
-    "set": 1
-  },
-  {
-    "orario": "18:35",
-    "giocatori": "Pawel Kos - Tomasz Stachera",
-    "quota1": "1.81",
-    "quota2": "1.87",
-    "set": 1
-  },
-  {
-    "orario": "18:35",
-    "giocatori": "Jan Muska - Jakub Ruzicka",
-    "quota1": "1.72",
-    "quota2": "2.00",
-    "set": 1
-  },
-  {
-    "orario": "18:55",
-    "giocatori": "Ondrej Kadavy - Filip Strejc",
-    "quota1": "1.77",
-    "quota2": "1.92",
-    "set": 1
-  },
-  {
-    "orario": "19:00",
-    "giocatori": "Patryk Kiejda - Kamil Kos",
-    "quota1": "1.83",
-    "quota2": "1.85",
-    "set": 1
-  },
-  {
-    "orario": "20:00",
-    "giocatori": "Denys Kovtanyuk - Szymon Toborek",
-    "quota1": "1.81",
-    "quota2": "1.89",
-    "set": 1
-  },
-  {
-    "orario": "20:10",
-    "giocatori": "Ivan Jemelka - Radomir Benesz",
-    "quota1": "1.86",
-    "quota2": "1.84",
-    "set": 1
-  },
-  {
-    "orario": "20:15",
-    "giocatori": "Peter Chvojka - Karel Zeman",
-    "quota1": "1.76",
-    "quota2": "1.95",
-    "set": 1
-  },
-  {
-    "orario": "20:20",
-    "giocatori": "Tomas Krejci - Zbynek Vyskocil",
-    "quota1": "1.76",
-    "quota2": "1.96",
-    "set": 1
-  },
-  {
-    "orario": "20:35",
-    "giocatori": "Tomas Krcil - Jan Vidourek",
-    "quota1": "1.74",
-    "quota2": "1.97",
-    "set": 1
-  },
-  {
-    "orario": "20:45",
-    "giocatori": "Tomas Ogrocki - Karel Zeman",
-    "quota1": "1.99",
-    "quota2": "1.73",
-    "set": 1
-  },
-  {
-    "orario": "21:10",
-    "giocatori": "Jonas Bartolomej - Ivan Jemelka",
-    "quota1": "1.86",
-    "quota2": "1.84",
-    "set": 1
-  },
-  {
-    "orario": "21:15",
-    "giocatori": "Peter Chvojka - Jiri Vanous",
-    "quota1": "1.98",
-    "quota2": "1.75",
-    "set": 1
-  },
-  {
-    "orario": "21:40",
-    "giocatori": "Miroslav Dolezal - Ivan Jemelka",
-    "quota1": "1.82",
-    "quota2": "1.87",
-    "set": 1
-  },
-  {
-    "orario": "22:05",
-    "giocatori": "Ladislav Vosyka - Tomas Krcil",
-    "quota1": "1.83",
-    "quota2": "1.85",
+    "orario": "23:25",
+    "giocatori": "Miroslav Dolezal - Jonas Bartolomej",
+    "quota1": "1.85",
+    "quota2": "1.86",
     "set": 1
   },
   {
     "orario": "23:25",
     "giocatori": "Filip Strejc - Martin Stusek",
+    "quota1": "1.86",
+    "quota2": "1.83",
+    "set": 1
+  },
+  {
+    "orario": "08:15",
+    "giocatori": "Ales Drozd - Michal Janik",
+    "quota1": "1.88",
+    "quota2": "1.82",
+    "set": 1
+  },
+  {
+    "orario": "08:40",
+    "giocatori": "Anton Veliiev - Ivan Heuman",
+    "quota1": "1.72",
+    "quota2": "2.01",
+    "set": 1
+  },
+  {
+    "orario": "08:45",
+    "giocatori": "Jan Przybyla - Michal Janik",
+    "quota1": "1.75",
+    "quota2": "1.98",
+    "set": 1
+  },
+  {
+    "orario": "09:55",
+    "giocatori": "Ales Krcil - Tomas Rein",
+    "quota1": "1.77",
+    "quota2": "1.94",
+    "set": 1
+  },
+  {
+    "orario": "10:10",
+    "giocatori": "Ivan Heuman - Dalibor Velky Jnr",
     "quota1": "1.84",
-    "quota2": "1.87",
+    "quota2": "1.85",
+    "set": 1
+  },
+  {
+    "orario": "12:15",
+    "giocatori": "Michal Janik - Jakub Volny",
+    "quota1": "1.80",
+    "quota2": "1.90",
+    "set": 1
+  },
+  {
+    "orario": "13:45",
+    "giocatori": "Oldrich Vaclahovsky - Michal Janik",
+    "quota1": "1.85",
+    "quota2": "1.85",
     "set": 1
   }
 ]
