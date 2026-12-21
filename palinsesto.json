@@ -1,51 +1,107 @@
 [
   {
-    "orario": "20:00",
-    "giocatori": "Michal Prochazka - Jan Benak",
-    "quota1": "1.92",
-    "quota2": "1.79",
+    "orario": "08:40",
+    "giocatori": "Petr Chlad - Filip Mandrysz",
+    "quota1": "1.81",
+    "quota2": "1.89",
     "set": 1
   },
   {
-    "orario": "20:10",
-    "giocatori": "Adam Kanak - Tomas Molin",
-    "quota1": "1.79",
+    "orario": "08:55",
+    "giocatori": "Simon Holik - Joel Mathias Hlavenka",
+    "quota1": "1.86",
+    "quota2": "1.85",
+    "set": 1
+  },
+  {
+    "orario": "10:30",
+    "giocatori": "Mateusz Galus - Dawid Stapor",
+    "quota1": "1.76",
+    "quota2": "1.96",
+    "set": 1
+  },
+  {
+    "orario": "10:55",
+    "giocatori": "Simon Holik - Zdenek Muhlhauser",
+    "quota1": "1.81",
+    "quota2": "1.89",
+    "set": 1
+  },
+  {
+    "orario": "12:20",
+    "giocatori": "Tomas Cerveny Jr - Tomas Rein",
+    "quota1": "1.76",
     "quota2": "1.93",
     "set": 1
   },
   {
-    "orario": "20:40",
-    "giocatori": "Ivan Heuman - Tomas Molin",
+    "orario": "12:45",
+    "giocatori": "Oldrich Vaclahovsky - Filip Mandrysz",
     "quota1": "1.80",
-    "quota2": "1.89",
+    "quota2": "1.91",
     "set": 1
   },
   {
-    "orario": "21:25",
-    "giocatori": "Ondrej Kadavy - Tomas Vorisek",
-    "quota1": "1.94",
-    "quota2": "1.79",
+    "orario": "12:50",
+    "giocatori": "Lukas Vich - Ales Brandtl Jr",
+    "quota1": "1.81",
+    "quota2": "1.90",
     "set": 1
   },
   {
-    "orario": "21:40",
-    "giocatori": "Ivan Heuman - Adam Kanak",
-    "quota1": "1.83",
-    "quota2": "1.89",
+    "orario": "13:15",
+    "giocatori": "Richard Jancak - Petr Chlad",
+    "quota1": "1.78",
+    "quota2": "1.93",
     "set": 1
   },
   {
-    "orario": "22:05",
-    "giocatori": "Martin Chmelicek - Jakub Horky",
-    "quota1": "1.83",
-    "quota2": "1.89",
-    "set": 1
-  },
-  {
-    "orario": "22:15",
-    "giocatori": "Radomir Benesz - Jindrich Mayrhofer",
+    "orario": "13:20",
+    "giocatori": "Tomas Cerveny Jr - Ales Brandtl Jr",
     "quota1": "1.84",
     "quota2": "1.84",
+    "set": 1
+  },
+  {
+    "orario": "13:25",
+    "giocatori": "Jachym Zacharda - David Vesecky",
+    "quota1": "1.90",
+    "quota2": "1.80",
+    "set": 1
+  },
+  {
+    "orario": "13:40",
+    "giocatori": "Radek Sedlacek - Jan Krupnik",
+    "quota1": "1.88",
+    "quota2": "1.82",
+    "set": 1
+  },
+  {
+    "orario": "13:45",
+    "giocatori": "Oldrich Vaclahovsky - Petr Chlad",
+    "quota1": "1.76",
+    "quota2": "1.95",
+    "set": 1
+  },
+  {
+    "orario": "14:05",
+    "giocatori": "Tomas Trnka - Martin Mastera",
+    "quota1": "1.80",
+    "quota2": "1.90",
+    "set": 1
+  },
+  {
+    "orario": "14:50",
+    "giocatori": "Ales Brandtl Jr - Tomas Rein",
+    "quota1": "1.82",
+    "quota2": "1.88",
+    "set": 1
+  },
+  {
+    "orario": "14:55",
+    "giocatori": "Martin Cerny - Jachym Zacharda",
+    "quota1": "1.91",
+    "quota2": "1.80",
     "set": 1
   }
 ]
