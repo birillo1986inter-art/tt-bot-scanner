@@ -10,7 +10,7 @@
     "orario": "16:50",
     "giocatori": "Pavel Cibik - Martin Dvorak",
     "quota1": "1.85",
-    "quota2": "1.85",
+    "quota2": "1.83",
     "set": 1
   },
   {
@@ -64,16 +64,16 @@
   },
   {
     "orario": "18:05",
-    "giocatori": "Karol Guzy - Damian Bucko",
-    "quota1": "1.84",
-    "quota2": "1.87",
+    "giocatori": "Jan Rambousek - Ondrej Polak",
+    "quota1": "1.90",
+    "quota2": "1.79",
     "set": 1
   },
   {
     "orario": "18:05",
-    "giocatori": "Jan Rambousek - Ondrej Polak",
-    "quota1": "1.90",
-    "quota2": "1.81",
+    "giocatori": "Karol Guzy - Damian Bucko",
+    "quota1": "1.84",
+    "quota2": "1.87",
     "set": 1
   },
   {
@@ -86,8 +86,15 @@
   {
     "orario": "18:30",
     "giocatori": "Stojek Karol - Szymon Toborek",
-    "quota1": "1.95",
-    "quota2": "1.76",
+    "quota1": "1.92",
+    "quota2": "1.78",
+    "set": 1
+  },
+  {
+    "orario": "18:35",
+    "giocatori": "Pawel Kos - Tomasz Stachera",
+    "quota1": "1.72",
+    "quota2": "1.99",
     "set": 1
   },
   {
