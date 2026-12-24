@@ -1,58 +1,100 @@
 [
   {
-    "orario": "21:40",
-    "giocatori": "Jiri Palat - Daniel Branny",
+    "orario": "08:15",
+    "giocatori": "Anton Veliiev - Bruno Mrowetz",
+    "quota1": "1.72",
+    "quota2": "2.00",
+    "set": 1
+  },
+  {
+    "orario": "08:40",
+    "giocatori": "Jonas Rak - Jaroslav Baca",
+    "quota1": "1.78",
+    "quota2": "1.93",
+    "set": 1
+  },
+  {
+    "orario": "08:45",
+    "giocatori": "Lukas Slavik - Bruno Mrowetz",
+    "quota1": "2.01",
+    "quota2": "1.72",
+    "set": 1
+  },
+  {
+    "orario": "09:55",
+    "giocatori": "David Vesecky - Michal Prochazka",
     "quota1": "1.84",
-    "quota2": "1.89",
-    "set": 1
-  },
-  {
-    "orario": "21:45",
-    "giocatori": "Tomas Ogrocki - Jan Przybyla",
-    "quota1": "1.77",
-    "quota2": "1.95",
-    "set": 1
-  },
-  {
-    "orario": "21:50",
-    "giocatori": "Filip Marat - Daniel Vojna",
-    "quota1": "1.79",
-    "quota2": "1.91",
-    "set": 1
-  },
-  {
-    "orario": "21:55",
-    "giocatori": "Filip Strejc - Tomas Vorisek",
-    "quota1": "1.86",
     "quota2": "1.84",
     "set": 1
   },
   {
-    "orario": "22:10",
-    "giocatori": "Michal Janik Jr - Michal Raska",
-    "quota1": "1.99",
-    "quota2": "1.74",
+    "orario": "10:10",
+    "giocatori": "Jaroslav Baca - Jan Skvrna",
+    "quota1": "1.84",
+    "quota2": "1.84",
     "set": 1
   },
   {
-    "orario": "22:35",
-    "giocatori": "Jan Kabelka - Jan Vidourek",
-    "quota1": "1.98",
-    "quota2": "1.74",
+    "orario": "10:15",
+    "giocatori": "Bruno Mrowetz - Michal Macurak",
+    "quota1": "1.92",
+    "quota2": "1.79",
     "set": 1
   },
   {
-    "orario": "22:50",
-    "giocatori": "Jaroslav Dohnal - Filip Marat",
+    "orario": "10:55",
+    "giocatori": "David Vesecky - Jan Kocab",
+    "quota1": "1.84",
+    "quota2": "1.84",
+    "set": 1
+  },
+  {
+    "orario": "12:10",
+    "giocatori": "Bruno Mrowetz - Michal Macurak",
+    "quota1": "2.00",
+    "quota2": "1.72",
+    "set": 1
+  },
+  {
+    "orario": "12:15",
+    "giocatori": "Lukas Slavik - Frantisek Chaloupka",
     "quota1": "1.89",
-    "quota2": "1.80",
+    "quota2": "1.81",
     "set": 1
   },
   {
-    "orario": "23:25",
-    "giocatori": "Tomas Vorisek - Martin Stusek",
-    "quota1": "1.81",
-    "quota2": "1.89",
+    "orario": "12:40",
+    "giocatori": "Jan Skvrna - Michal Macurak",
+    "quota1": "1.83",
+    "quota2": "1.85",
+    "set": 1
+  },
+  {
+    "orario": "12:45",
+    "giocatori": "Kamil Kleprlik - Frantisek Chaloupka",
+    "quota1": "1.80",
+    "quota2": "1.91",
+    "set": 1
+  },
+  {
+    "orario": "13:15",
+    "giocatori": "Jan Krupnik - Lukas Slavik",
+    "quota1": "1.84",
+    "quota2": "1.84",
+    "set": 1
+  },
+  {
+    "orario": "13:45",
+    "giocatori": "Kamil Kleprlik - Lukas Slavik",
+    "quota1": "1.72",
+    "quota2": "2.00",
+    "set": 1
+  },
+  {
+    "orario": "14:10",
+    "giocatori": "Michal Macurak - Dominik Pawlik",
+    "quota1": "1.84",
+    "quota2": "1.85",
     "set": 1
   }
 ]
