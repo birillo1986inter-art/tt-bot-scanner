@@ -1,37 +1,86 @@
 [
   {
-    "orario": "08:10",
-    "giocatori": "Daniel Branny - Dominik Pawlik",
-    "quota1": "1.96",
-    "quota2": "1.76",
+    "orario": "16:05",
+    "giocatori": "Jan Lovl - Jan Ruzicka",
+    "quota1": "1.73",
+    "quota2": "1.98",
     "set": 1
   },
   {
-    "orario": "09:10",
-    "giocatori": "Pavel Vinansky - Daniel Branny",
+    "orario": "16:55",
+    "giocatori": "Ales Langer - Jan Hendrych",
+    "quota1": "2.01",
+    "quota2": "1.72",
+    "set": 1
+  },
+  {
+    "orario": "17:35",
+    "giocatori": "Jan Ruzicka - Martin Chmelicek",
+    "quota1": "1.79",
+    "quota2": "1.92",
+    "set": 1
+  },
+  {
+    "orario": "17:55",
+    "giocatori": "Ales Langer - Dominik Pasek",
+    "quota1": "1.90",
+    "quota2": "1.80",
+    "set": 1
+  },
+  {
+    "orario": "18:55",
+    "giocatori": "Ales Langer - Jakub Dvorak",
+    "quota1": "1.97",
+    "quota2": "1.75",
+    "set": 1
+  },
+  {
+    "orario": "20:10",
+    "giocatori": "Lukas Krupnik Jnr - Jonas Bartolomej",
+    "quota1": "1.75",
+    "quota2": "1.95",
+    "set": 1
+  },
+  {
+    "orario": "21:15",
+    "giocatori": "Daniel Vitasek - Dalibor Velky Jnr",
+    "quota1": "1.92",
+    "quota2": "1.79",
+    "set": 1
+  },
+  {
+    "orario": "21:40",
+    "giocatori": "Jaroslav Neuwirth Jr - Lukas Krupnik Jnr",
+    "quota1": "1.89",
+    "quota2": "1.81",
+    "set": 1
+  },
+  {
+    "orario": "21:55",
+    "giocatori": "Maxim Truchlik - Jaroslav Dohnal",
+    "quota1": "1.84",
+    "quota2": "1.84",
+    "set": 1
+  },
+  {
+    "orario": "22:25",
+    "giocatori": "Lukas Dominik Rek - Daniel Vojna",
     "quota1": "1.80",
     "quota2": "1.90",
     "set": 1
   },
   {
-    "orario": "09:45",
-    "giocatori": "Borek Moravec - Anton Veliiev",
-    "quota1": "1.99",
-    "quota2": "1.73",
+    "orario": "22:35",
+    "giocatori": "Tomas Motacek - Lubomir Vana",
+    "quota1": "1.90",
+    "quota2": "1.80",
     "set": 1
   },
   {
-    "orario": "09:55",
-    "giocatori": "Jachym Zacharda - Petr Dvorak",
-    "quota1": "2.00",
-    "quota2": "1.72",
-    "set": 1
-  },
-  {
-    "orario": "10:15",
-    "giocatori": "Ales Cizek - Jan Krupnik",
-    "quota1": "1.88",
-    "quota2": "1.78",
+    "orario": "22:55",
+    "giocatori": "Maxim Truchlik - Daniel Vojna",
+    "quota1": "1.84",
+    "quota2": "1.84",
     "set": 1
   }
 ]
