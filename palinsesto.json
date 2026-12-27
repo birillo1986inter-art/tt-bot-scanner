@@ -1,19 +1,5 @@
 [
   {
-    "orario": "15:40",
-    "giocatori": "Ales Cizek - Pavel Vinansky",
-    "quota1": "1.83",
-    "quota2": "1.89",
-    "set": 1
-  },
-  {
-    "orario": "15:45",
-    "giocatori": "Jan Vranca - Simon Mezlik",
-    "quota1": "1.80",
-    "quota2": "1.91",
-    "set": 1
-  },
-  {
     "orario": "16:15",
     "giocatori": "Jiri Vanous - Petr Chlad",
     "quota1": "1.88",
@@ -21,10 +7,17 @@
     "set": 1
   },
   {
+    "orario": "16:20",
+    "giocatori": "Ondrej Varecka - Jiri Melichar",
+    "quota1": "1.99",
+    "quota2": "1.72",
+    "set": 1
+  },
+  {
     "orario": "16:40",
     "giocatori": "Ales Cizek - Daniel Vitasek",
-    "quota1": "1.76",
-    "quota2": "1.95",
+    "quota1": "1.78",
+    "quota2": "1.93",
     "set": 1
   },
   {
@@ -84,6 +77,13 @@
     "set": 1
   },
   {
+    "orario": "18:25",
+    "giocatori": "Tomas Cerveny Jr - Josef Vintr",
+    "quota1": "1.93",
+    "quota2": "1.72",
+    "set": 1
+  },
+  {
     "orario": "20:10",
     "giocatori": "Ivan Heuman - Jan Skvrna",
     "quota1": "1.93",
@@ -100,8 +100,8 @@
   {
     "orario": "20:40",
     "giocatori": "Jan Gembala - Jan Skvrna",
-    "quota1": "1.75",
-    "quota2": "1.96",
+    "quota1": "1.73",
+    "quota2": "1.99",
     "set": 1
   },
   {
@@ -114,7 +114,7 @@
   {
     "orario": "21:05",
     "giocatori": "Jan Ruzicka - Martin Chmelicek",
-    "quota1": "1.80",
+    "quota1": "1.82",
     "quota2": "1.89",
     "set": 1
   },
