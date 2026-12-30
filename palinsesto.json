@@ -1,30 +1,23 @@
 [
   {
-    "orario": "08:10",
-    "giocatori": "Lukas Krupnik Jnr - Jan Oleksik",
+    "orario": "08:00",
+    "giocatori": "Sylwester Wloszek - Jan Masternak",
     "quota1": "1.80",
-    "quota2": "1.91",
+    "quota2": "1.92",
     "set": 1
   },
   {
-    "orario": "08:15",
-    "giocatori": "Michal Raska - Ondrej Coufal",
-    "quota1": "1.84",
+    "orario": "08:10",
+    "giocatori": "Lukas Krupnik Jnr - Jan Oleksik",
+    "quota1": "1.87",
     "quota2": "1.84",
     "set": 1
   },
   {
-    "orario": "08:45",
-    "giocatori": "Dominik Pawlik - Ondrej Coufal",
-    "quota1": "1.80",
-    "quota2": "1.91",
-    "set": 1
-  },
-  {
-    "orario": "09:10",
-    "giocatori": "Martin Sobota - Lukas Krupnik Jnr",
-    "quota1": "1.80",
-    "quota2": "1.91",
+    "orario": "08:30",
+    "giocatori": "Marcin Stepien - Dawid Stapor",
+    "quota1": "1.90",
+    "quota2": "1.82",
     "set": 1
   },
   {
@@ -35,6 +28,13 @@
     "set": 1
   },
   {
+    "orario": "10:15",
+    "giocatori": "Ondrej Coufal - Vojtech Konvicka",
+    "quota1": "1.96",
+    "quota2": "1.75",
+    "set": 1
+  },
+  {
     "orario": "10:25",
     "giocatori": "David Vesecky - Martin Cerny",
     "quota1": "2.00",
@@ -42,31 +42,10 @@
     "set": 1
   },
   {
-    "orario": "11:40",
-    "giocatori": "Jakub Volny - Lukas Krupnik Snr",
-    "quota1": "1.84",
-    "quota2": "1.84",
-    "set": 1
-  },
-  {
-    "orario": "12:15",
-    "giocatori": "Adam Kanak - Jan Skvrna",
-    "quota1": "1.90",
-    "quota2": "1.80",
-    "set": 1
-  },
-  {
-    "orario": "12:20",
-    "giocatori": "Lukas Dominik Rek - Filip Marat",
-    "quota1": "1.84",
-    "quota2": "1.84",
-    "set": 1
-  },
-  {
-    "orario": "12:40",
-    "giocatori": "Jakub Volny - Martin Sobota",
-    "quota1": "1.72",
-    "quota2": "2.00",
+    "orario": "10:55",
+    "giocatori": "Petr Vanek - Martin Cerny",
+    "quota1": "1.80",
+    "quota2": "1.90",
     "set": 1
   },
   {
@@ -74,6 +53,27 @@
     "giocatori": "Borek Moravec - Jan Skvrna",
     "quota1": "1.80",
     "quota2": "1.90",
+    "set": 1
+  },
+  {
+    "orario": "12:50",
+    "giocatori": "Ondrej Knazik - Radek Muller",
+    "quota1": "1.78",
+    "quota2": "1.92",
+    "set": 1
+  },
+  {
+    "orario": "12:55",
+    "giocatori": "Ales Langer - Vaclav Hejda Jr",
+    "quota1": "1.95",
+    "quota2": "1.76",
+    "set": 1
+  },
+  {
+    "orario": "13:10",
+    "giocatori": "Lukas Krupnik Jnr - Dominik Stefek",
+    "quota1": "2.00",
+    "quota2": "1.72",
     "set": 1
   },
   {
@@ -86,8 +86,8 @@
   {
     "orario": "13:25",
     "giocatori": "Ondrej Varecka - Martin Sulc",
-    "quota1": "2.01",
-    "quota2": "1.71",
+    "quota1": "2.00",
+    "quota2": "1.72",
     "set": 1
   },
   {
@@ -98,17 +98,17 @@
     "set": 1
   },
   {
-    "orario": "13:45",
-    "giocatori": "Borek Moravec - Adam Kanak",
-    "quota1": "1.85",
-    "quota2": "1.85",
+    "orario": "14:10",
+    "giocatori": "Martin Sobota - Lukas Krupnik Snr",
+    "quota1": "1.74",
+    "quota2": "1.98",
     "set": 1
   },
   {
-    "orario": "14:10",
-    "giocatori": "Martin Sobota - Lukas Krupnik Snr",
-    "quota1": "2.00",
-    "quota2": "1.72",
+    "orario": "14:15",
+    "giocatori": "Jan Skvrna - David Skulina",
+    "quota1": "1.73",
+    "quota2": "1.99",
     "set": 1
   },
   {
