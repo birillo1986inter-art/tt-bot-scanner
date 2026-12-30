@@ -1,19 +1,5 @@
 [
   {
-    "orario": "16:05",
-    "giocatori": "Jakub Ruzicka - Tomas Nevrtal",
-    "quota1": "1.77",
-    "quota2": "1.97",
-    "set": 1
-  },
-  {
-    "orario": "16:20",
-    "giocatori": "Jiri Melichar - David Sochor",
-    "quota1": "1.87",
-    "quota2": "1.83",
-    "set": 1
-  },
-  {
     "orario": "16:30",
     "giocatori": "Jakub Caban - Michal Szostak",
     "quota1": "1.80",
@@ -24,28 +10,21 @@
     "orario": "16:45",
     "giocatori": "Tomas Ogrocki - David Osvald",
     "quota1": "1.88",
-    "quota2": "1.82",
+    "quota2": "1.84",
     "set": 1
   },
   {
     "orario": "16:50",
     "giocatori": "Vaclav Hejda Jr - Ondrej Fiklik",
     "quota1": "1.90",
-    "quota2": "1.79",
+    "quota2": "1.81",
     "set": 1
   },
   {
     "orario": "16:55",
     "giocatori": "Tomas Cerveny Jr - Tomas Rein",
-    "quota1": "1.95",
-    "quota2": "1.77",
-    "set": 1
-  },
-  {
-    "orario": "17:00",
-    "giocatori": "Denys Kovtanyuk - Michal Szostak",
-    "quota1": "1.99",
-    "quota2": "1.73",
+    "quota1": "1.82",
+    "quota2": "1.91",
     "set": 1
   },
   {
@@ -93,8 +72,8 @@
   {
     "orario": "18:50",
     "giocatori": "Ondrej Fiklik - David Sochor",
-    "quota1": "1.90",
-    "quota2": "1.80",
+    "quota1": "1.94",
+    "quota2": "1.77",
     "set": 1
   },
   {
@@ -115,19 +94,12 @@
     "orario": "20:15",
     "giocatori": "Tomas Ogrocki - Peter Chvojka",
     "quota1": "1.86",
-    "quota2": "1.82",
+    "quota2": "1.84",
     "set": 1
   },
   {
     "orario": "20:55",
     "giocatori": "Tomas Vorisek - Filip Strejc",
-    "quota1": "2.00",
-    "quota2": "1.73",
-    "set": 1
-  },
-  {
-    "orario": "21:15",
-    "giocatori": "Karel Zeman - Tomas Ogrocki",
     "quota1": "2.00",
     "quota2": "1.73",
     "set": 1
@@ -142,8 +114,8 @@
   {
     "orario": "21:55",
     "giocatori": "Tomas Vorisek - Martin Stusek",
-    "quota1": "1.92",
-    "quota2": "1.79",
+    "quota1": "1.89",
+    "quota2": "1.81",
     "set": 1
   },
   {
