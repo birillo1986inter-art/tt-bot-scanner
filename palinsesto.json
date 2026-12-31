@@ -1,37 +1,16 @@
 [
   {
-    "orario": "16:05",
-    "giocatori": "Martin Jirasek - Martin Chmelicek",
-    "quota1": "1.79",
-    "quota2": "1.92",
-    "set": 1
-  },
-  {
-    "orario": "16:15",
-    "giocatori": "Jan Krupnik - Daniel Vitasek",
-    "quota1": "1.73",
-    "quota2": "1.99",
-    "set": 1
-  },
-  {
-    "orario": "16:45",
-    "giocatori": "Dalibor Velky Jnr - Daniel Vitasek",
-    "quota1": "1.79",
-    "quota2": "1.92",
-    "set": 1
-  },
-  {
     "orario": "17:15",
     "giocatori": "Erik Precek - Jan Krupnik",
-    "quota1": "1.84",
-    "quota2": "1.84",
+    "quota1": "1.94",
+    "quota2": "1.77",
     "set": 1
   },
   {
     "orario": "17:35",
     "giocatori": "Martin Chmelicek - Milan Flesar",
-    "quota1": "1.97",
-    "quota2": "1.74",
+    "quota1": "2.00",
+    "quota2": "1.72",
     "set": 1
   },
   {
@@ -53,6 +32,13 @@
     "giocatori": "Dalibor Velky Jnr - Kamil Kleprlik",
     "quota1": "1.87",
     "quota2": "1.81",
+    "set": 1
+  },
+  {
+    "orario": "21:40",
+    "giocatori": "Ivan Heuman - Jan Krupnik",
+    "quota1": "2.01",
+    "quota2": "1.71",
     "set": 1
   }
 ]
